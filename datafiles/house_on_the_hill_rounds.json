@@ -383,7 +383,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "belated_birthday", "layer": "rainbow", "count": 1, "spread": 0, "cooldown": 0
+			"class": "party", "layer": "party", "count": 1, "spread": 0, "cooldown": 0
 		}
 	],
 	[
@@ -404,7 +404,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "moab", "layer": "hta", "count": 30, "spread": 100, "cooldown": 0
+			"class": "moab", "layer": "hta", "count": 30, "spread": 60, "cooldown": 0
 		}
 	],
 	[
@@ -422,7 +422,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "moab", "layer": "zap", "count": 4, "spread": 600, "cooldown": 0
+			"class": "moab", "layer": "zap", "count": 6, "spread": 300, "cooldown": 0
 		}
 	],
 	[
@@ -432,6 +432,9 @@
 		},
 		{
 			"class": "party", "layer": "birthday_boy", "count": 1, "spread": 0, "cooldown": 0
+		},
+		{
+			"class": "moab", "layer": "zomg", "count": 2, "spread": 450, "cooldown": 990
 		}
 	]
 ]

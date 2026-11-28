@@ -2634,13 +2634,22 @@ function scr_setup_bloon_stats(){
 			"wish": {
 				sprite: "spr_lesser_wish_bloon",
 				"object": "obj_wish_bloon",
-				layers: 6500, rbe: 6500, health: 6500, "big_bloon_tier": 5,
-				damage: 45, density: 1, speed: 1.3,
+				layers: 5500, rbe: 5500, health: 5500, "big_bloon_tier": 5,
+				damage: 45, density: 1, speed: 1.66,
+			}
+		},
+		"party": {
+			"off_track": true,
+			"party": {
+				sprite: "spr_party_bloon",
+				"object": "obj_party_bloon",
+				layers: 6700, rbe: 6700, health: 6700, "big_bloon_tier": 5,
+				damage: 30, density: 1, speed: 0.6,
 			},
 			"birthday_boy": {
 				sprite: "spr_real_birthday_boy_bloon",
 				"object": "obj_party_bloon",
-				layers: 6700, rbe: 6700, health: 6700, "big_bloon_tier": 5,
+				layers: 8700, rbe: 6700, health: 6700, "big_bloon_tier": 5,
 				damage: 45, density: 1, speed: 0.6,
 			}
 		}
