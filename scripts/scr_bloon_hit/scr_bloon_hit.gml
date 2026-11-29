@@ -207,6 +207,9 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 			_metallic_break = false	
 		}
 	}
+	if variable_struct_exists(_projectile_stats, "no_metallic_break") {
+		_metallic_break = false	
+	}
 	
 	if _stopped_by_lead and _metallic_break {
 		if instance_exists(_projectile) {
@@ -436,6 +439,21 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 					variable_struct_remove(bloon_stats, "zombie_stats")	
 				}
 			}
+			
+			if variable_struct_exists(_bloon.bloon_stats, "none_track") {
+				bloon_stats.none_track = _bloon.bloon_stats.none_track	
+			}
+			if variable_struct_exists(_bloon.bloon_stats, "lasso_d") {
+				var _lasso = variable_struct_get(_bloon.bloon_stats, "lasso_d")
+				if instance_exists(_lasso) {
+					var _nu_bloon = id;
+					with (_lasso) {
+						scr_lasso_capture(_nu_bloon)
+					}
+					bloon_stats.lasso_d = _bloon.bloon_stats.lasso_d 
+				}
+			}
+			
 			if variable_struct_exists(_bloon.bloon_stats, "goop") {
 				bloon_stats.goop = _bloon.bloon_stats.goop;
 				bloon_stats.goop_time = _bloon.bloon_stats.goop_time;

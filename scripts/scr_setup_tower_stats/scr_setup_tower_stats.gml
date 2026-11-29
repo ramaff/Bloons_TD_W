@@ -318,7 +318,7 @@ function scr_setup_tower_stats(){
 						upgrade_cost: 3700
 					},
 					{
-						keyword: "Trickshots",
+						keyword: "XL Lasso",
 						upgrade_cost: 7800
 					}
 				]

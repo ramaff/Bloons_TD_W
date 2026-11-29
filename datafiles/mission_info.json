@@ -73,14 +73,14 @@
         "difficulty": "advanced"
     },
     "rm_wall_street": {
-        "heroes": ["trickster"],
-        "paths": [{"trickster": ["Lasso"]}],
+        "heroes": ["angry_squirrel"],
+        "paths": [{"angry_squirrel": ["Tree Tosser"]}],
         "added_cash": 600,
         "difficulty": "advanced"
     },
     "rm_the_high_court": {
-        "heroes": ["angry_squirrel"],
-        "paths": [{"angry_squirrel": ["Tree Tosser"]}],
+        "heroes": ["trickster"],
+        "paths": [{"trickster": ["Lasso"]}],
         "added_cash": 600,
         "difficulty": "expert"
     },

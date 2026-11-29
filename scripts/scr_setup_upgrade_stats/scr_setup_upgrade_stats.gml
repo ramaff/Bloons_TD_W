@@ -469,13 +469,13 @@ function scr_setup_upgrade_stats(){
 				}
 			},
 			"Lasso": {
-				upgrade_string: "Tangle bloons in lassos. Each can each hold 1000 rbe worth of bloons.",
+				upgrade_string: "Tangle bloons in lassos. Each can each hold 1000 rbe worth of bloons. Pop bloons half as often.",
 				projectile_replacement: true,
 				upgrade_script: scr_trickster_projectile_replace,
 				projectile_stats: [
 					{
-						object: "obj_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 30,
-						create_script: scr_lasso_start, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+						object: "obj_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+						create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
 					}
 				],
 				additional_attacks: [
@@ -483,8 +483,8 @@ function scr_setup_upgrade_stats(){
 						delay: 240, attack_cooldown: 0, range: 150,
 						projectile_stats: [
 							{
-								object: "obj_around_the_world_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 30,
-								create_script: scr_lasso_start, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+								object: "obj_around_the_world_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+								create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
 							}
 						]
 					},
@@ -492,8 +492,39 @@ function scr_setup_upgrade_stats(){
 						delay: 240, attack_cooldown: 0, range: 150,
 						projectile_stats: [
 							{
-								object: "obj_walk_the_bloon_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 30,
-								create_script: scr_lasso_start, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+								object: "obj_walk_the_bloon_yoyo", sprite: "spr_lasso", pierce: 200, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+								create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+							}
+						]
+					}
+				]
+			},
+			"XL Lasso": {
+				upgrade_string: "Lassos hold 3x as many bloons.",
+				projectile_replacement: true,
+				upgrade_script: scr_trickster_projectile_replace,
+				projectile_stats: [
+					{
+						object: "obj_yoyo", sprite: "spr_lasso_xl", pierce: 600, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+						create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+					}
+				],
+				additional_attacks: [
+					{
+						delay: 240, attack_cooldown: 0, range: 150,
+						projectile_stats: [
+							{
+								object: "obj_around_the_world_yoyo", sprite: "spr_lasso_xl", pierce: 600, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+								create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
+							}
+						]
+					},
+					{
+						delay: 240, attack_cooldown: 0, range: 150,
+						projectile_stats: [
+							{
+								object: "obj_walk_the_bloon_yoyo", sprite: "spr_lasso_xl", pierce: 600, damage: 1, speed: 8, lifespan: 999999, tick_frequency: 60, no_metallic_break: true,
+								create_script: scr_lasso_start, destroy_script: scr_lasso_expire, contact_script: scr_lasso_capture, step_scripts: [scr_lasso_step]
 							}
 						]
 					}
