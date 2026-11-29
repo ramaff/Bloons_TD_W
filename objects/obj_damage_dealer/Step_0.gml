@@ -1,6 +1,14 @@
 /// @description Insert description here
 // You can write your code in this editor
 
+var _scripts = projectile_stats.step_scripts
+var _script_count = array_length(_scripts)
+var _i;
+
+for(_i = 0; _i < _script_count; _i++) {
+	script_execute(_scripts[_i])	
+}
+
 if variable_struct_exists(projectile_stats, "lobbing") {
 	
 	y -= projectile_stats.lobbing.speed

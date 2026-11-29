@@ -41,6 +41,9 @@ function scr_create_tower_projectiles(_projectile_stats, _xx = x, _yy = y, _targ
 				if !variable_struct_exists(projectile_stats, "tower_stick_id") {
 					projectile_stats.tower_stick_id = projectile_stats.tower_id;
 				}
+				if !variable_struct_exists(projectile_stats, "step_scripts") {
+					projectile_stats.step_scripts = []	
+				}
 				
 				array_push(_proj_ids, id)
 				
@@ -125,7 +128,10 @@ function scr_create_tower_projectiles(_projectile_stats, _xx = x, _yy = y, _targ
 							sprite_index = spr_explosion_part
 						}
 					}
-				}	
+				}
+				if variable_struct_exists(projectile_stats, "create_script") {
+					script_execute(projectile_stats.create_script)	
+				}
 			}
 			_dir += _spread;
 		}

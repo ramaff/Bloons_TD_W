@@ -11,8 +11,8 @@
   "name":"obj_venus_bloon_trap",
   "overriddenProperties":[],
   "parent":{
-    "name":"Projectiles",
-    "path":"folders/Objects/Projectiles.yy",
+    "name":"yoyo type projectiles",
+    "path":"folders/Objects/Projectiles/yoyo type projectiles.yy",
   },
   "parentObjectId":{
     "name":"obj_damage_dealer",

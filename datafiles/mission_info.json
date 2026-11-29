@@ -73,7 +73,8 @@
         "difficulty": "advanced"
     },
     "rm_wall_street": {
-        "towers": ["bongo_monkey"],
+        "heroes": ["trickster"],
+        "paths": [{"trickster": ["Lasso"]}],
         "added_cash": 600,
         "difficulty": "advanced"
     },

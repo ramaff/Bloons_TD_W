@@ -216,7 +216,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 	}
 	
 	if variable_struct_exists(_projectile_stats, "hit_script") {
-		script_execute(_projectile_stats.hit_script)
+		script_execute(_projectile_stats.hit_script, _bloon)
 	}
 	
 	if variable_struct_exists(_projectile_stats, "freeze")  {

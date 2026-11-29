@@ -313,6 +313,14 @@ function scr_setup_tower_stats(){
 				[
 				],
 				[
+					{
+						keyword: "Lasso",
+						upgrade_cost: 3700
+					},
+					{
+						keyword: "Trickshots",
+						upgrade_cost: 7800
+					}
 				]
 			]
 		},

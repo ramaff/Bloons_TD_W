@@ -1,6 +1,10 @@
 /// @description Insert description here
 // You can write your code in this editor
 
+if variable_struct_exists(projectile_stats, "contact_script") {
+	script_execute(projectile_stats.contact_script)
+}
+
 if variable_struct_exists(other.bloon_stats, "damage_keys") {
 	//show_debug_message("other.bloon_stats.damage_keys")
 	//show_debug_message(other.bloon_stats.damage_keys)

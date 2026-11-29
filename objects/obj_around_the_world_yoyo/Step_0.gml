@@ -16,6 +16,7 @@ if instance_exists(projectile_stats.tower_id) {
 	}
 	
 	if instance_exists(target) {
+		variable_struct_set(projectile_stats.damage_keys, target.bloon_stats.target_category, true)
 		if point_distance(_xx, _yy, target.x, target.y) > (_range + 10) {
 			target = noone;
 			if !instance_exists(target) {
