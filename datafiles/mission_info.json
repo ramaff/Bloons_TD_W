@@ -69,7 +69,7 @@
     "rm_house_on_the_hill": {
         "towers": [],
         "heroes": [],
-        "added_cash": 60000,
+        "added_cash": 600,
         "difficulty": "advanced"
     },
     "rm_wall_street": {

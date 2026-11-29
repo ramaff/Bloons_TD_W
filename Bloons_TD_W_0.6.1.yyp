@@ -285,6 +285,7 @@
     {"id":{"name":"obj_special_deliveries_moab","path":"objects/obj_special_deliveries_moab/obj_special_deliveries_moab.yy",},},
     {"id":{"name":"obj_special_delivery_spew","path":"objects/obj_special_delivery_spew/obj_special_delivery_spew.yy",},},
     {"id":{"name":"obj_splitter_bloon","path":"objects/obj_splitter_bloon/obj_splitter_bloon.yy",},},
+    {"id":{"name":"obj_spray_paint_monkey","path":"objects/obj_spray_paint_monkey/obj_spray_paint_monkey.yy",},},
     {"id":{"name":"obj_static_bloon","path":"objects/obj_static_bloon/obj_static_bloon.yy",},},
     {"id":{"name":"obj_stick_to_tower_proj","path":"objects/obj_stick_to_tower_proj/obj_stick_to_tower_proj.yy",},},
     {"id":{"name":"obj_straight_to_exit_bloon","path":"objects/obj_straight_to_exit_bloon/obj_straight_to_exit_bloon.yy",},},

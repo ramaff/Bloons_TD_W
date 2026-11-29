@@ -1568,6 +1568,9 @@ function scr_setup_upgrade_stats(){
 				]
 			}
 		},
+		"spray_paint_monkey": {
+			
+		},
 		"green_monkey": {
 			"Photosynthesis": {
 				range: 10,

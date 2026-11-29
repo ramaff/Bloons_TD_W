@@ -899,8 +899,9 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_road_spikes",
 			butt_sprite: "spr_road_spikes_butt",
 			road_item: true,
-			total_cost: 30,
+			total_cost: 25,
 			upgrade_cost: 0,
+			max_count: 999,
 			
 		},
 		"exploding_pineapple": {
@@ -908,8 +909,9 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_exploding_pineapple",
 			butt_sprite: "spr_pineapple_butt",
 			road_item: true,
-			total_cost: 30,
+			total_cost: 25,
 			upgrade_cost: 0,
+			max_count: 999,
 			
 		},
 		"supply_drop": {
@@ -968,6 +970,7 @@ function scr_setup_tower_stats(){
 			delay: 2,
 			attack_cooldown: 0,
 			attack_angle_offset: 0,
+			max_count: 1,
 	
 			projectile_stats: [
 			],
@@ -976,13 +979,15 @@ function scr_setup_tower_stats(){
 		},
 		"spray_paint_monkey": {
 			tower_sprite: "spr_spray_paint_monkey",
+			tower_object: "obj_spray_paint_monkey",
 			butt_sprite: "spr_spray_paint_monkey_butt",
-			total_cost: 1600,
+			total_cost: 1200,
 			upgrade_cost: 0,
 			range: 90,
 			delay: 2,
 			attack_cooldown: 0,
 			attack_angle_offset: 0,
+			max_count: 1,
 	
 			tower_attack_script: scr_spray_paint_spray,
 			tower_sprite: "spr_spray_paint_monkey",
