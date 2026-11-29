@@ -894,50 +894,6 @@ function scr_setup_tower_stats(){
 				]
 			]
 		},
-		"bongo_monkey": {
-			tower_sprite: "spr_bongo_monkey",
-			tower_object: "obj_bongo_monkey",
-			butt_sprite: "spr_bongo_tower_butt",
-			total_cost: 750,
-			upgrade_cost: 0,
-			range: 90,
-			delay: 2,
-			attack_cooldown: 0,
-			attack_angle_offset: 0,
-	
-			projectile_stats: [
-			],
-			upgrades: [
-				[
-				],
-				[
-					{
-						keyword: "Louder Music",
-						upgrade_cost: 300
-					},
-					{
-						keyword: "Inspiring Music",
-						upgrade_cost: 1000
-					}
-				]
-			],
-			split_upgrades: [
-				[
-				],
-				[
-				],
-				[
-					{
-						keyword: "Spray Paint Artist",
-						upgrade_cost: 1200
-					},
-					{
-						keyword: "Complete Makeover",
-						upgrade_cost: 2000
-					}
-				]
-			]
-		},
 		"road_spikes": {
 			tower_sprite: "spr_road_spikes",
 			tower_object: "obj_road_spikes",
@@ -1001,6 +957,77 @@ function scr_setup_tower_stats(){
 					"ability_script": scr_summon_golden_bloon
 				}
 			},
+		},
+		"bongo_monkey": {
+			tower_sprite: "spr_bongo_monkey",
+			tower_object: "obj_bongo_monkey",
+			butt_sprite: "spr_bongo_tower_butt",
+			total_cost: 750,
+			upgrade_cost: 0,
+			range: 90,
+			delay: 2,
+			attack_cooldown: 0,
+			attack_angle_offset: 0,
+	
+			projectile_stats: [
+			],
+			
+			upgrades: []
+		},
+		"spray_paint_monkey": {
+			tower_sprite: "spr_spray_paint_monkey",
+			butt_sprite: "spr_spray_paint_monkey_butt",
+			total_cost: 1600,
+			upgrade_cost: 0,
+			range: 90,
+			delay: 2,
+			attack_cooldown: 0,
+			attack_angle_offset: 0,
+	
+			tower_attack_script: scr_spray_paint_spray,
+			tower_sprite: "spr_spray_paint_monkey",
+			camo_detection: true,
+			projectile_stats: [
+				{
+					sprite: "spr_spray_paint_red",
+					pierce: 2,
+					damage: 0,
+					speed: 13,
+					lifespan: 10,
+					camo_detection: true,
+					lead_hit: true,
+					paint: 1,
+					paint_time: 120,
+					make_over: true
+				},
+				{
+					sprite: "spr_spray_paint_blue",
+					pierce: 2,
+					damage: 0,
+					speed: 13,
+					direction: 120,
+					lifespan: 10,
+					camo_detection: true,
+					lead_hit: true,
+					paint: 1,
+					paint_time: 120,
+					make_over: true
+				},
+				{
+					sprite: "spr_spray_paint_green",
+					pierce: 2,
+					damage: 0,
+					speed: 13,
+					direction: 240,
+					lifespan: 10,
+					camo_detection: true,
+					lead_hit: true,
+					paint: 1,
+					paint_time: 120,
+					make_over: true
+				}
+			],
+			upgrades: []
 		},
 		"green_monkey": {
 			tower_sprite: "spr_green_monkey",

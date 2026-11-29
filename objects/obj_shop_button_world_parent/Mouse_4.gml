@@ -1,7 +1,7 @@
 
-if scr_mission_complete("training_room") {
+if scr_mission_complete(mission_req) {
 
-	global.menu = MENU.shop_1
+	global.menu = mission_room
 	if room != rm_menu {
 		global.previous_room = room
 	}

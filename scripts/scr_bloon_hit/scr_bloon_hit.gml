@@ -244,7 +244,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 		_bloon.bloon_stats.fire_og_tower_id = _projectile_stats.tower_id;
 	}
 	if variable_struct_exists(_projectile_stats, "paint") {
-		_bloon.bloon_stats.paint = _projectile_stats.paint;
+		/*_bloon.bloon_stats.paint = _projectile_stats.paint;
 		_bloon.bloon_stats.paint_time = _projectile_stats.paint_time;
 		if variable_struct_exists(_bloon.bloon_stats, "camo") {
 			variable_struct_remove(_bloon.bloon_stats, "camo")
@@ -277,7 +277,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 			_bloon.bloon_stats.speed = _bloon.bloon_stats.speed * 0.5
 			_bloon.speed = _bloon.bloon_stats.speed
 			_bloon.path_speed = _bloon.speed
-		}
+		} */
 		if variable_struct_exists(_projectile_stats, "make_over") and !variable_struct_exists(_bloon.bloon_stats, "make_over") {
 			if _bloon.bloon_stats.big_bloon_tier <= 2 {
 				var _target_layer = _projectile_stats.targeting

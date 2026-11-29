@@ -7,6 +7,12 @@ if global.menu = MENU.shop_1 {
 		"golden_bloon_jar"
 	]
 }
+if global.menu = MENU.shop_3 {
+	_goodies = [
+		"bongo_monkey",
+		"spray_paint_monkey"
+	]
+}
 
 var _i;
 

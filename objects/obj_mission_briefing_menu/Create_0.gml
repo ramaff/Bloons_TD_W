@@ -6,7 +6,7 @@ track_name = ""
 track_info = {}
 
 var _unlocked_towers = struct_get_names(global.towers_progress)
-var _xx = 320;
+var _xx = 384;
 var _yy = 60;
 var _count = 0;
 
@@ -17,28 +17,32 @@ for(var _i = 0; _i < array_length(global.added_towers); _i++) {
 		_unlocked_towers[array_length(_unlocked_towers)] = _tower	
 	}
 }
+var _j = 0
 
-for(var _i = 0; _i < array_length(_unlocked_towers); _i++) {
-	var _tower = _unlocked_towers[_i]
-	if !array_contains(global.added_towers, _tower) {
-		if _tower = "selected" {
-			continue;
+for(_j = 0; _j < array_length(_unlocked_towers) / 6; _j++) {
+	for(var _i = 0; _i < array_length(_unlocked_towers); _i++) {
+		if _count < array_length(_unlocked_towers) {
+			var _tower = _unlocked_towers[_i]
+			if !array_contains(global.added_towers, _tower) {
+				if _tower = "selected" {
+					continue;
+				}
+				if variable_struct_get(variable_struct_get(global.towers_progress, _tower), "unlocked") = false {
+					continue;
+				}
+			}
+			_xx += 64;	
+			with instance_create_depth(_xx, _yy + (64 * (_count mod 2)), depth - 2, obj_mission_tower_butt) {
+				base_tower_id = _tower
+				tower_stats = scr_get_tower_stats(base_tower_id)
+				if variable_struct_exists(tower_stats, "butt_sprite") {
+					sprite_index = asset_get_index(tower_stats.butt_sprite)
+				}
+			}
 		}
-		if variable_struct_get(variable_struct_get(global.towers_progress, _tower), "unlocked") = false {
-			continue;
-		}
+		_count++;
 	}
-	if _count mod 2 = 0 {
-		_xx += 64;	
-	}
-	with instance_create_depth(_xx, _yy + (64 * (_count mod 2)), depth - 2, obj_mission_tower_butt) {
-		base_tower_id = _tower
-		tower_stats = scr_get_tower_stats(base_tower_id)
-		if variable_struct_exists(tower_stats, "butt_sprite") {
-			sprite_index = asset_get_index(tower_stats.butt_sprite)
-		}
-	}
-	_count++;
+	_yy += 64;
 }
 
 _xx = -64;

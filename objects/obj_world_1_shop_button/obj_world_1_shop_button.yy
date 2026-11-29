@@ -2,9 +2,7 @@
   "$GMObject":"",
   "%Name":"obj_world_1_shop_button",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_world_1_shop_button",
@@ -35,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_world_map_button",
-    "path":"sprites/spr_world_map_button/spr_world_map_button.yy",
+    "name":"spr_world_map_shop_button",
+    "path":"sprites/spr_world_map_shop_button/spr_world_map_shop_button.yy",
   },
   "spriteMaskId":null,
   "visible":true,

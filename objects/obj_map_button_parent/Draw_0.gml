@@ -33,8 +33,8 @@ if abs(mouse_x - x) < 32 and abs(mouse_y - y) < 32 {
 		scr_draw_outline_text(x - 76, y - 112, "not completed")
 	} */
 	var _mission_info = variable_struct_get(global.mission_unlocks, _track)
-	scr_draw_outline_text(x - 76, y - 112, _mission_info.difficulty)
-	scr_draw_outline_text(x - 76, y - 160, _track_info.name)
+	scr_draw_outline_text(x - 76, y - 80, _mission_info.difficulty)
+	scr_draw_outline_text(x - 76, y - 104, _track_info.name)
 	//draw_sprite_ext(asset_get_index(_track_info.track_sprite), 0, x, y - 160, 0.25, 0.25, 0, c_white, image_alpha);
 	
 }

@@ -121,10 +121,13 @@ global.towers_progress = {
 	"bongo_monkey": {
 		"unlocked": false	
 	},
+	"spray_paint_monkey": {
+		"unlocked": false	
+	},
 	"green_monkey": {
 		"unlocked": false	
 	},
-	"ice_ball": {
+	"ice_monkey": {
 		"unlocked": false	
 	}
 }
