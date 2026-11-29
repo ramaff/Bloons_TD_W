@@ -91,13 +91,13 @@ tracks_info = {
 		"paths": [pth_snow_field],
 		"round_data": "snow_field_rounds.json",
 		"name": "snow field",
-		"requirement": "traffic_jam"
+		"requirement": "zen_garden"
 	},
 	"rm_house_on_the_hill": {
 		"paths": [pth_house_on_the_hill],
 		"round_data": "house_on_the_hill_rounds.json",
 		"name": "house on the hill",
-		"requirement": "traffic_jam"
+		"requirement": "snow_field"
 	}
 }
 global.mission = "training_room"
