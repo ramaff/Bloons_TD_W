@@ -335,7 +335,7 @@ function scr_setup_upgrade_stats(){
 				max_health: 50,
 			},
 		},
-		"trickster": {
+		"yoyo_trickster": {
 			"Walk the Bloon": {
 				upgrade_string: "Additional yoyo that performs the 'Walk the Bloon' trick.",
 				additional_attacks: [
@@ -1572,7 +1572,7 @@ function scr_setup_upgrade_stats(){
 			
 		},
 		"green_monkey": {
-			"Photosynthesis": {
+			"Photosynthesis+": {
 				range: 10,
 				fire_rate_multiplier: 2,
 				upgrade_string: "Doubles sun production, resulting in more flowers being planted."
@@ -1598,7 +1598,7 @@ function scr_setup_upgrade_stats(){
 				]
 			},
 			"Garden Warfare": {
-				upgrade_string: "Massively upgrades the potency of plants",
+				upgrade_string: "Triples venus bloon traps. Summon costlier flowers that shoot out stronger thorns more often.",
 			}
 		},
 		"ice_monkey": {

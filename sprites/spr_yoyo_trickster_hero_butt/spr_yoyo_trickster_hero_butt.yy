@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_trickster_hero_butt",
+  "%Name":"spr_yoyo_trickster_hero_butt",
   "bboxMode":0,
   "bbox_bottom":62,
   "bbox_left":1,
@@ -22,7 +22,7 @@
     {"$GMImageLayer":"","%Name":"2af6d991-47fc-403d-9e99-afd450127d13","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"2af6d991-47fc-403d-9e99-afd450127d13","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","blendMode":0,"displayName":"default","isLocked":false,"name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_trickster_hero_butt",
+  "name":"spr_yoyo_trickster_hero_butt",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -34,7 +34,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_trickster_hero_butt",
+    "%Name":"spr_yoyo_trickster_hero_butt",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -58,7 +58,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_trickster_hero_butt",
+    "name":"spr_yoyo_trickster_hero_butt",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -70,7 +70,7 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9e46beff-c6b8-4bee-ae38-b2f211ff82f9","path":"sprites/spr_trickster_hero_butt/spr_trickster_hero_butt.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9e46beff-c6b8-4bee-ae38-b2f211ff82f9","path":"sprites/spr_yoyo_trickster_hero_butt/spr_yoyo_trickster_hero_butt.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"49db4bbf-a910-46fa-92dc-422128db6579","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

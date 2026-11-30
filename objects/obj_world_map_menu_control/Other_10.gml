@@ -1,5 +1,4 @@
-//var _towers = struct_get_names(global.tower_stats)
-//var _heroes = ["jim", "angry_squirrel", "clown_monkey", "trickster"]
+
 //var _towers = [""]
 var _towers = struct_get_names(global.towers_progress)
 var _heroes = struct_get_names(global.heroes_progress)

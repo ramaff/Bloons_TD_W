@@ -143,7 +143,7 @@ global.heroes_progress = {
 	"clown_monkey": {
 		"unlocked": false	
 	},
-	"trickster": {
+	"yoyo_trickster": {
 		"unlocked": false	
 	}
 }
@@ -157,6 +157,9 @@ global.upgrades_progress = {
 	},
 	"clown_monkey": {
 		"unlocked_paths": {"Clown Moab": {"unlocked_upgrades": 2}}
+	},
+	"yoyo_trickster": {
+		"unlocked_paths": {"Hot Streak": {"unlocked_upgrades": 2}}
 	},
 	"sling_shot_monkey": {
 		"unlocked_paths": {"Long Shot": {"unlocked_upgrades": 2}}	

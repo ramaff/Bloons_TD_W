@@ -63,6 +63,9 @@ for(var _i = 0; _i < array_length(global.added_heroes); _i++) {
 
 for(var _i = 0; _i < array_length(_unlocked_heroes); _i++) {
 	var _hero = _unlocked_heroes[_i]
+	if !variable_struct_exists(global.tower_stats, _hero) {
+		continue	
+	}
 	if !array_contains(global.added_heroes, _hero) {
 		if _hero = "selected" {
 			continue;

@@ -108,6 +108,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_hero",
 			tower_sprite: "spr_angry_squirrel",
 			butt_sprite: "spr_angry_squirrel_hero_butt",
+			flavor_text: "Throws acorns. When losing HP becomes mad. While mad, shoots and recovers from stun 5x faster.",
 			total_cost: 450,
 			upgrade_cost: 0,
 			range: 115,
@@ -188,6 +189,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_clown_monkey",
 			tower_sprite: "spr_clown_monkey",
 			butt_sprite: "spr_clown_monkey_hero_butt",
+			flavor_text: "Summons bloon animals that produce extra cash. Sneaks helpful bloons into the incoming bloon swarn.",
 			total_cost: 300,
 			upgrade_cost: 0,
 			range: 150,
@@ -244,10 +246,11 @@ function scr_setup_tower_stats(){
 				]
 			]
 		},
-		"trickster": {
+		"yoyo_trickster": {
 			tower_object: "obj_trickster",
 			tower_sprite: "spr_trickster",
-			butt_sprite: "spr_trickster_hero_butt",
+			butt_sprite: "spr_yoyo_trickster_hero_butt",
+			flavor_text: "",
 			total_cost: 600,
 			upgrade_cost: 0,
 			range: 150,
@@ -327,6 +330,7 @@ function scr_setup_tower_stats(){
 		"sling_shot_monkey": {
 			tower_sprite: "spr_pebble_monkey",
 			butt_sprite: "spr_sling_shot_tower_butt",
+			flavor_text: "Shoots stones at a slow pace that pop up to 3 bloons.",
 			total_cost: 250,
 			upgrade_cost: 0,
 			range: 120,
@@ -376,6 +380,7 @@ function scr_setup_tower_stats(){
 		"cactus_monkey": {
 			tower_sprite: "spr_cactus_monkey",
 			butt_sprite: "spr_cactus_monkey_tower_butt",
+			flavor_text: "Shoots thorns in 4 directions rapidly.",
 			total_cost: 350,
 			upgrade_cost: 0,
 			range: 105,
@@ -431,6 +436,7 @@ function scr_setup_tower_stats(){
 		"marbles_monkey": {
 			tower_sprite: "spr_marbles_monkey",
 			butt_sprite: "spr_marbles_monkey_tower_butt",
+			flavor_text: "Throws marbles on to the ground that spend a long time and pop passing by bloons.",
 			total_cost: 450,
 			upgrade_cost: 0,
 			range: 155,
@@ -502,6 +508,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_pogo_stick_monkey",
 			tower_object: "obj_pogo_stick_monkey",
 			butt_sprite: "spr_pogo_stick_monkey_tower_butt",
+			flavor_text: "Jumps on bloons, popping many in an area.",
 			tower_base: true,
 			tower_base_sprite: "spr_pogo_pad",
 			total_cost: 430,
@@ -559,6 +566,7 @@ function scr_setup_tower_stats(){
 		"pineapple_monkey": {
 			tower_sprite: "spr_pineapple_monkey",
 			butt_sprite: "spr_pineapple_monkey_tower_butt",
+			flavor_text: "Throws a powerful exploding pineapple, which pops a large amount of bloons at once.",
 			total_cost: 475,
 			upgrade_cost: 0,
 			range: 200,
@@ -635,6 +643,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_assassin_monkey",
 			tower_object: "obj_assassin_monkey",
 			butt_sprite: "spr_assassin_tower_butt",
+			flavor_text: "Backstabs targeted bloons directly. Damages 4 layers at once.",
 			total_cost: 590,
 			upgrade_cost: 0,
 			range: 240,
@@ -687,6 +696,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_haunted_monkey",
 			tower_object: "obj_haunted_monkey",
 			butt_sprite: "spr_haunted_tower_butt",
+			flavor_text: "Possessed by a ghost, which orbits and rapidly shoots ectoplasm.",
 			total_cost: 425,
 			upgrade_cost: 0,
 			range: 125,
@@ -734,6 +744,7 @@ function scr_setup_tower_stats(){
 		"goonkey": {
 			tower_sprite: "spr_goonkey",
 			butt_sprite: "spr_goonkey_tower_butt",
+			flavor_text: "Shoots goo balls that apply a slowing effect, and pierce multiple bloons.",
 			total_cost: 330,
 			upgrade_cost: 0,
 			range: 110,
@@ -784,6 +795,7 @@ function scr_setup_tower_stats(){
 		"caster_monkey": {
 			tower_sprite: "spr_caster_monkey",
 			butt_sprite: "spr_caster_monkey_butt",
+			flavor_text: "Casts magic. Upgrades to cast engravements, which lowers bloon density. This causes bloons to require less pierce to pop.",
 			total_cost: 510,
 			upgrade_cost: 0,
 			range: 135,
@@ -837,6 +849,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_skateboard_monkey",
 			tower_object: "obj_skateboard_monkey",
 			butt_sprite: "spr_skateboard_monkey_butt",
+			flavor_text: "Rides along the track, popping everything it runs into.",
 			tower_base: true,
 			tower_base_sprite: "spr_grind_rail",
 			total_cost: 570,
@@ -898,6 +911,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_road_spikes",
 			tower_object: "obj_road_spikes",
 			butt_sprite: "spr_road_spikes_butt",
+			flavor_text: "Place on the track to pop up to 10 bloons.",
 			road_item: true,
 			total_cost: 25,
 			upgrade_cost: 0,
@@ -908,6 +922,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_pineapple",
 			tower_object: "obj_exploding_pineapple",
 			butt_sprite: "spr_pineapple_butt",
+			flavor_text: "Explodes after 3 seconds, doing damage in a wide area.",
 			road_item: true,
 			total_cost: 25,
 			upgrade_cost: 0,
@@ -918,6 +933,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_monkey",
 			tower_sprite: "spr_supply_drop_pad",
 			butt_sprite: "spr_supply_drop_butt",
+			flavor_text: "Gives $200 every 2 minutes.",
 			total_cost: 0,
 			upgrade_cost: 0,
 			range: 150,
@@ -941,6 +957,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_golden_bloon_jar",
 			tower_sprite: "spr_golden_bloon_jar",
 			butt_sprite: "spr_golden_bloon_jar_butt",
+			flavor_text: "Unleash a golden bloon every 3 minutes, which gives cash whenever it is damaged.",
 			total_cost: 0,
 			upgrade_cost: 0,
 			range: 150,
@@ -964,6 +981,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_bongo_monkey",
 			tower_object: "obj_bongo_monkey",
 			butt_sprite: "spr_bongo_tower_butt",
+			flavor_text: "Bloons popped in range give extra cash when popped.",
 			total_cost: 750,
 			upgrade_cost: 0,
 			range: 90,
@@ -981,6 +999,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_spray_paint_monkey",
 			tower_object: "obj_spray_paint_monkey",
 			butt_sprite: "spr_spray_paint_monkey_butt",
+			flavor_text: "Converts bloons within range into a different color. The color is determined by the targetting of the tower.",
 			total_cost: 1200,
 			upgrade_cost: 0,
 			range: 90,
@@ -1039,7 +1058,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_green_monkey",
 			butt_sprite: "spr_green_monkey_butt",
 			total_cost: 660,
-			flavor_text: "Grows flowers overtime that take up space and shoot thorns.",
+			flavor_text: "Grows flowers using photosythesis that shoot thorns. Gardens need space to grow.",
 			upgrade_cost: 0,
 			range: 110,
 			delay: 10,
@@ -1058,7 +1077,7 @@ function scr_setup_tower_stats(){
 						upgrade_cost: 390
 					},
 					{
-						keyword: "Photosynthesis",
+						keyword: "Photosynthesis+",
 						upgrade_cost: 630
 					}
 				]
@@ -1083,6 +1102,7 @@ function scr_setup_tower_stats(){
 		"ice_monkey": {
 			tower_sprite: "spr_ice_monkey",
 			butt_sprite: "spr_ice_monkey_butt",
+			flavor_text: "Freezes bloons in an area. Frozen bloons are metallic, so they require special conditions to pop, such as heat/explosions.",
 			total_cost: 430,
 			upgrade_cost: 0,
 			range: 80,

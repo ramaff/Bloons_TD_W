@@ -52,7 +52,7 @@
         "difficulty": "advanced"
     },
     "rm_traffic_jam": {
-        "heroes": ["trickster"],
+        "heroes": ["yoyo_trickster"],
         "added_cash": 500,
         "difficulty": "advanced"
     },
@@ -79,8 +79,8 @@
         "difficulty": "advanced"
     },
     "rm_the_high_court": {
-        "heroes": ["trickster"],
-        "paths": [{"trickster": ["Lasso"]}],
+        "heroes": ["yoyo_trickster"],
+        "paths": [{"yoyo_trickster": ["Lasso"]}],
         "added_cash": 600,
         "difficulty": "expert"
     },
