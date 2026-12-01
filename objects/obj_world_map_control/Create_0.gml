@@ -26,3 +26,15 @@ for(var _i = 0; _i < _towers_selected_amt; _i++) {
 if string_pos("world_map", room_get_name(room)) != -1 {
 	scr_save_game()
 }
+
+world_strings = {
+	"rm_menu": "menu",
+	"rm_world_1_map": "world 1",
+	"rm_world_1_5_map": "transition 1:2",
+	"rm_world_1b_map": "world 1b",
+	"rm_world_2_map": "world 2",
+	"rm_world_2_5_map": "transition 2:3",
+	"rm_world_3_map": "world 3",
+	"rm_world_3b_map": "transition 3:-1",
+	"rm_world_minus_1_map": "world -1"
+}
