@@ -2,7 +2,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 1
 		},
 		{
 			"class": "normal", "layer": "blue", "count": 20, "spread": 45, "cooldown": 0
@@ -11,7 +11,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 1
 		},
 		{
 			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 0
@@ -23,7 +23,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 1
 		},
 		{
 			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 0
@@ -37,8 +37,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_sprite": "spr_splitter_bloon",
+			"round_icon_index": 1
 		},
 		{
 			"class": "splitter", "layer": "blue", "count": 20, "spread": 45, "cooldown": 0
@@ -46,7 +46,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -55,8 +55,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_sprite": "spr_splitter_bloon",
+			"round_icon_index": 1
 		},
 		{
 			"class": "splitter", "layer": "blue", "count": 20, "spread": 60, "cooldown": 0
@@ -68,7 +68,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 6
 		},
 		{
 			"class": "normal", "layer": "white", "count": 15, "spread": 80, "cooldown": 0
@@ -76,7 +76,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -91,7 +91,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -106,7 +106,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -116,7 +116,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 6
 		},
 		{
 			"class": "normal", "layer": "white", "count": 20, "spread": 60, "cooldown": 0
@@ -128,7 +128,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 15, "spread": 80, "cooldown": 0
@@ -136,7 +136,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -152,7 +152,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 15, "spread": 80, "cooldown": 0
@@ -163,7 +163,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_block_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -172,7 +172,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -181,7 +181,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_mini_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -190,7 +190,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_bloon",
 			"round_icon_index": 0
 		},
 		{
@@ -205,7 +205,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_mini_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -214,7 +214,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -226,7 +226,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_block_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -241,7 +241,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_mini_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -250,7 +250,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_block_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -265,7 +265,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -280,7 +280,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -292,7 +292,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_mini_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -301,7 +301,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -310,7 +310,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -322,7 +322,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -334,7 +334,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_ninja_bloon",
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -344,7 +344,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 0
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 120, "spread": 10, "cooldown": 0
@@ -352,7 +352,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_icy_block_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -361,7 +361,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_mini_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -370,7 +370,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_moab_icon",
 			"round_icon_index": 0
 		},
 		{
@@ -379,14 +379,14 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_snow_ball_bloon_icon",
 			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "mini", "count": 30, "spread": 50, "cooldown": 0
 		},
 		{
-			"class": "snow", "layer": "ball", "count": 10, "spread": 100, "cooldown": 150
+			"class": "snow", "layer": "ball", "count": 10, "spread": 100, "cooldown": 600
 		}
 	]
 ]

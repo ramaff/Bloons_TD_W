@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Armoured Class Bloons",
-    "path":"folders/Sprites/bloons/Armoured Class Bloons.yy",
+    "name":"metallic bloons",
+    "path":"folders/Sprites/bloons/metallic bloons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

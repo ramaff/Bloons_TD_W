@@ -20,7 +20,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_index": 2
 		},
 		{
 			"class": "normal", "layer": "green", "count": 30, "spread": 60, "cooldown": 0
@@ -28,8 +28,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_bloon_icon",
+			"round_icon_index": 2
 		},
 		{
 			"class": "normal", "layer": "blue", "count": 30, "spread": 60, "cooldown": 0,
@@ -38,7 +38,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_deflation_bloon_icon",
 			"round_icon_index": 1
 		},
 		{
@@ -48,7 +48,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_index": 3
 		},
 		{
 			"class": "normal", "layer": "yellow", "count": 30, "spread": 60, "cooldown": 0
@@ -56,7 +56,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_regrow_splitter_bloon",
 			"round_icon_index": 1
 		},
 		{
@@ -66,8 +66,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 2
 		},
 		{
 			"class": "normal", "layer": "green", "count": 30, "spread": 60, "cooldown": 0,
@@ -76,7 +76,7 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
+			"round_icon_sprite": "spr_shielded_bloon_icon",
 			"round_icon_index": 1
 		},
 		{
@@ -86,8 +86,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "red", "count": 1, "spread": 0, "cooldown": 0
@@ -96,7 +96,7 @@
 	[
 		{
 			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_index": 4
 		},
 		{
 			"class": "normal", "layer": "pink", "count": 40, "spread": 45, "cooldown": 0
@@ -104,8 +104,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_splitter_bloon",
+			"round_icon_index": 2
 		},
 		{
 			"class": "splitter", "layer": "green", "count": 30, "spread": 60, "cooldown": 0,
@@ -114,8 +114,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 3
 		},
 		{
 			"class": "normal", "layer": "yellow", "count": 30, "spread": 60, "cooldown": 0,
@@ -124,8 +124,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_shielded_bloon_icon",
+			"round_icon_index": 2
 		},
 		{
 			"class": "normal", "layer": "green", "count": 70, "spread": 20, "cooldown": 0,
@@ -134,8 +134,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "blue", "count": 1, "spread": 0, "cooldown": 0
@@ -143,8 +143,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_bloon_icon",
+			"round_icon_index": 6
 		},
 		{
 			"class": "normal", "layer": "white", "count": 40, "spread": 45, "cooldown": 0,
@@ -153,8 +153,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_splitter_bloon",
+			"round_icon_index": 3
 		},
 		{
 			"class": "splitter", "layer": "yellow", "count": 30, "spread": 60, "cooldown": 0,
@@ -163,8 +163,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 4
 		},
 		{
 			"class": "normal", "layer": "pink", "count": 40, "spread": 45, "cooldown": 0,
@@ -173,8 +173,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_shielded_bloon_icon",
+			"round_icon_index": 3
 		},
 		{
 			"class": "normal", "layer": "yellow", "count": 70, "spread": 20, "cooldown": 0,
@@ -183,8 +183,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "green", "count": 1, "spread": 0, "cooldown": 0
@@ -192,8 +192,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_bloon_icon",
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 50, "spread": 35, "cooldown": 0,
@@ -202,8 +202,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_splitter_bloon",
+			"round_icon_index": 4
 		},
 		{
 			"class": "splitter", "layer": "pink", "count": 40, "spread": 45, "cooldown": 0,
@@ -212,8 +212,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 4
 		},
 		{
 			"class": "normal", "layer": "pink", "count": 50, "spread": 30, "cooldown": 0,
@@ -222,8 +222,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_shielded_bloon_icon",
+			"round_icon_index": 4
 		},
 		{
 			"class": "normal", "layer": "pink", "count": 85, "spread": 15, "cooldown": 0,
@@ -232,8 +232,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "yellow", "count": 1, "spread": 0, "cooldown": 0
@@ -241,8 +241,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_bloon_icon",
+			"round_icon_index": 8
 		},
 		{
 			"class": "normal", "layer": "rainbow", "count": 50, "spread": 30, "cooldown": 0,
@@ -251,8 +251,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_bloon",
+			"round_icon_index": 8
 		},
 		{
 			"class": "normal", "layer": "rainbow", "count": 35, "spread": 45, "cooldown": 0,
@@ -261,8 +261,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 45, "spread": 30, "cooldown": 0,
@@ -271,8 +271,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_shielded_bloon_icon",
+			"round_icon_index": 7
 		},
 		{
 			"class": "normal", "layer": "zebra", "count": 55, "spread": 30, "cooldown": 0,
@@ -281,8 +281,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "pink", "count": 1, "spread": 0, "cooldown": 0
@@ -290,8 +290,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_ceramic_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "ceramic", "count": 40, "spread": 40, "cooldown": 0,
@@ -300,8 +300,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_ceramic_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "ceramic", "count": 30, "spread": 50, "cooldown": 0,
@@ -310,8 +310,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_bloon",
+			"round_icon_index": 8
 		},
 		{
 			"class": "normal", "layer": "rainbow", "count": 45, "spread": 30, "cooldown": 0,
@@ -320,8 +320,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_shielded_bloon_icon",
+			"round_icon_index": 8
 		},
 		{
 			"class": "normal", "layer": "rainbow", "count": 55, "spread": 30, "cooldown": 0,
@@ -330,8 +330,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "belated_birthday", "layer": "candle", "count": 3, "spread": 0, "cooldown": 0
@@ -339,8 +339,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_tattered_brick_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "brick", "count": 30, "spread": 55, "cooldown": 0,
@@ -349,8 +349,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_regrow_brick_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "brick", "count": 20, "spread": 70, "cooldown": 0,
@@ -359,8 +359,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_camo_ceramic_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "ceramic", "count": 30, "spread": 45, "cooldown": 0,
@@ -369,8 +369,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_ceramic_shielded_bloon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "ceramic", "layer": "ceramic", "count": 40, "spread": 45, "cooldown": 0,
@@ -379,8 +379,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "party", "layer": "party", "count": 1, "spread": 0, "cooldown": 0
@@ -388,8 +388,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_rocket_moab_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "rocket", "count": 9, "spread": 150, "cooldown": 0
@@ -400,8 +400,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_hta_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "hta", "count": 30, "spread": 60, "cooldown": 0
@@ -409,8 +409,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_ddt_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "ddt", "count": 3, "spread": 180, "cooldown": 0
@@ -418,8 +418,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_zap_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "zap", "count": 6, "spread": 300, "cooldown": 0
@@ -427,8 +427,8 @@
 	],
 	[
 		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
+			"round_icon_sprite": "spr_non_specified_bounty_icon",
+			"round_icon_index": 0
 		},
 		{
 			"class": "party", "layer": "birthday_boy", "count": 1, "spread": 0, "cooldown": 0

@@ -68,7 +68,7 @@
     },
     "rm_house_on_the_hill": {
         "towers": [],
-        "heroes": [],
+        "heroes": ["jim"],
         "added_cash": 600,
         "difficulty": "advanced"
     },

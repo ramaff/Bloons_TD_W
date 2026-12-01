@@ -909,6 +909,7 @@ function scr_setup_bloon_stats(){
 			"ceramic": {
 				sprite: "spr_ceramic_bloon",
 				"tattered_sprite": "spr_ceramic_tattered",
+				"shielded_sprite": "spr_ceramic_shielded_bloon",
 				layers: 18,
 				index: 0,
 				rbe: 104,
@@ -1061,10 +1062,10 @@ function scr_setup_bloon_stats(){
 				index: 0, rbe: 616, health: 200,
 				density: 1, speed: 4.2, camo: true, metallic: true,
 				children: [
-					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo", "lead"]},
-					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo", "lead"]},
-					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo", "lead"]},
-					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo", "lead"]}
+					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo"]},
+					{"class": "ceramic", "layer": "ceramic", "properties": ["tattered", "camo"]},
+					{"class": "lead", "layer": "block", "properties": ["tattered"]},
+					{"class": "lead", "layer": "block", "properties": ["tattered"]}
 				]
 			},
 			"brc": {

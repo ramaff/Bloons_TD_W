@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"random 1 offs",
-    "path":"folders/Sprites/bloons/random 1 offs.yy",
+    "name":"Armoured Class Bloons",
+    "path":"folders/Sprites/bloons/Armoured Class Bloons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
