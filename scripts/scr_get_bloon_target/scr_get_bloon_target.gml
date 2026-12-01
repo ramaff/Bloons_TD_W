@@ -14,10 +14,10 @@ function scr_first_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
 	
 	if _check {
 		_best_target_info.path_position = _bloon.path_position
-		return true
+		return [true, _best_target_info]
 	}
 	
-	return false
+	return [false, _best_target_info]
 }
 
 function scr_last_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
@@ -27,10 +27,10 @@ function scr_last_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
 	
 	if _check {
 		_best_target_info.path_position = _bloon.path_position
-		return true
+		return [true, _best_target_info]
 	}
 	
-	return false
+	return [false, _best_target_info]
 }
 
 function scr_strong_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
@@ -50,12 +50,12 @@ function scr_strong_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) 
 	
 	if _check {
 		_best_target_info.bloon_power_level = _power_level
-		return true
+		return [true, _best_target_info]
 	} else if _power_level = _best_target_info.bloon_power_level {
 		return scr_first_targeting(_bloon, _best_target_info, _tower_stats, _p_dist)
 	}
 	
-	return false
+	return [false, _best_target_info]
 }
 
 function scr_close_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
@@ -64,10 +64,10 @@ function scr_close_targeting(_bloon, _best_target_info, _tower_stats, _p_dist) {
 	
 	if _check {
 		_best_target_info.bloon_distance = _p_dist
-		return true
+		return [true, _best_target_info]
 	}
 	
-	return false
+	return [false, _best_target_info]
 }
 
 function scr_get_bloon_target(_tower_stats, _xx = x, _yy = y, _targeting = "first", _range_boost = 0, _projectile_id = noone) {
@@ -114,20 +114,25 @@ function scr_get_bloon_target(_tower_stats, _xx = x, _yy = y, _targeting = "firs
 		
 		var _category_bloons = variable_struct_get(_target_categories, _target_order[_i])
 		var _bloon_count = array_length(_category_bloons)
+		var _tar_res = []
 		var _j;
 		for(_j = 0; _j < _bloon_count; _j++) {
 			with (_category_bloons[_j]) {
 				var _p_dist = distance_to_point(_xx, _yy)
 				if _p_dist <= _total_range {
-					if !variable_struct_exists(bloon_stats.projectile_hits, _projectile_id) and script_execute(_targeting_script, id, _best_target_info, _tower_stats, _p_dist, false) {
-						_target = id;
+					if !variable_struct_exists(bloon_stats.projectile_hits, _projectile_id) {
+						_tar_res = script_execute(_targeting_script, id, _best_target_info, _tower_stats, _p_dist, false)
+						if _tar_res[0] {
+							_best_target_info = _tar_res[1]
+							_target = id;
+						}
 					}
 				}
 			}
-			if instance_exists(_target) {
-				_specific_target_cat = _target_order[_i]
-				break;	
-			}
+		}
+		if instance_exists(_target) {
+			_specific_target_cat = _target_order[_i]
+			break;	
 		}
 	}
 	

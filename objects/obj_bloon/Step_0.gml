@@ -48,21 +48,6 @@ if variable_struct_exists(bloon_stats, "float to track") {
 	speed = 0;
 }
 
-if variable_struct_exists(bloon_stats, "freeze") {
-	
-	bloon_stats.freeze_time--;
-	
-	if bloon_stats.freeze_time <= 0 {
-		variable_struct_remove(bloon_stats, "freeze")
-		variable_struct_remove(bloon_stats, "freeze_time")
-		speed = bloon_stats.speed;
-		path_speed = bloon_stats.speed;
-	} else {
-		speed = 0;
-		path_speed = 0;
-	}
-}
-
 if variable_struct_exists(bloon_stats, "goop") {
 	
 	var _move_percent = 1 - ((bloon_stats.goop * 0.5) / power(2, other.bloon_stats.big_bloon_tier))
@@ -93,6 +78,21 @@ if variable_struct_exists(bloon_stats, "snow") {
 	
 	speed = bloon_stats.speed * _move_percent;
 	path_speed = bloon_stats.speed * _move_percent;
+}
+
+if variable_struct_exists(bloon_stats, "freeze") {
+	
+	bloon_stats.freeze_time--;
+	
+	if bloon_stats.freeze_time <= 0 {
+		variable_struct_remove(bloon_stats, "freeze")
+		variable_struct_remove(bloon_stats, "freeze_time")
+		speed = bloon_stats.speed;
+		path_speed = bloon_stats.speed;
+	} else {
+		speed = 0;
+		path_speed = 0;
+	}
 }
 
 if variable_struct_exists(bloon_stats, "magic_marking") {

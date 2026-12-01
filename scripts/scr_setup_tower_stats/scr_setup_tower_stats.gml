@@ -1106,10 +1106,10 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_ice_monkey",
 			butt_sprite: "spr_ice_monkey_butt",
 			flavor_text: "Freezes bloons in an area. Frozen bloons are metallic, so they require special conditions to pop, such as heat/explosions.",
-			total_cost: 430,
+			total_cost: 480,
 			upgrade_cost: 0,
 			range: 80,
-			delay: 101,
+			delay: 109,
 			attack_cooldown: 0,
 			attack_angle_offset: 0,
 			no_target: true,
@@ -1132,7 +1132,7 @@ function scr_setup_tower_stats(){
 			upgrades: [
 				[],
 				[
-					{keyword: "Stacking Snow", upgrade_cost: 260},
+					{keyword: "Stacking Snow", upgrade_cost: 350},
 					{keyword: "Enhanced Freeze", upgrade_cost: 450},
 				]
 			],

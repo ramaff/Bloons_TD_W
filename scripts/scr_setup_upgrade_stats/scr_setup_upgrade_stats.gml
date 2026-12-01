@@ -1626,7 +1626,7 @@ function scr_setup_upgrade_stats(){
 			"Enhanced Freeze": {
 				range: 15,
 				fire_rate_multiplier: 1.12,
-				upgrade_string: "Increases freeze radius, and status duration time.",
+				upgrade_string: "Increases freeze radius, fire rate, and status duration time.",
 				projectile_replacement: true,
 				projectile_stats: [
 					{
@@ -1640,7 +1640,7 @@ function scr_setup_upgrade_stats(){
 						pierce: 80,
 						size: 0.65,
 						freeze: 2,
-						freeze_time: 60,
+						freeze_time: 51,
 						snow: 1,
 						snow_time: 210
 					}
@@ -1662,7 +1662,7 @@ function scr_setup_upgrade_stats(){
 						pierce: 80,
 						size: 0.65,
 						freeze: 2,
-						freeze_time: 60,
+						freeze_time: 51,
 						snow: 3,
 						snow_time: 240
 					}
@@ -1684,7 +1684,7 @@ function scr_setup_upgrade_stats(){
 						pierce: 100,
 						size: 0.7,
 						freeze: 2,
-						freeze_time: 60,
+						freeze_time: 51,
 						snow: 6,
 						snow_time: 240
 					}

@@ -15,6 +15,4 @@ if variable_struct_exists(bloon_stats, "shielded") {
 
 draw_self()
 
-
-
-
+scr_draw_applied_bloon_status();
