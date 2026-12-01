@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_create_environmental_element",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_create_environmental_element",
+  "parent":{
+    "name":"environmental",
+    "path":"folders/Scripts/environmental.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

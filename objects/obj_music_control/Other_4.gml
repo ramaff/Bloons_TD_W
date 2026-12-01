@@ -9,11 +9,11 @@ if room = rm_game_start {
 if room = rm_world_1_map || room = rm_world_1b_map || room = rm_world_1_5_map || room = rm_world_2_map || room = rm_world_2_5_map {
 	_song = snd_world_map
 }
-if room = rm_world_3_map {
+if room = rm_world_3_map || room = rm_world_3b_map || room = rm_world_minus_1_map {
 	_song = snd_world_map_2
 }
 if room = rm_menu {
-	if global.previous_room == rm_world_3_map {
+	if global.previous_room == rm_world_3_map || global.previous_room == rm_world_3b_map || global.previous_room == rm_world_minus_1_map {
 		_song = snd_world_map_2	
 	} else {
 		_song = snd_world_map
@@ -54,6 +54,15 @@ if room = rm_wall_street {
 }
 if room = rm_the_high_court {
 	_song = snd_the_high_court
+}
+if room = rm_zen_garden {
+	_song = snd_zen_garden	
+}
+if room = rm_snow_field {
+	_song = snd_snow_field	
+}
+if room = rm_house_on_the_hill {
+	_song = snd_house_on_the_hill	
 }
 
 audio_sound_gain(_song, global.game_music_level, 0)

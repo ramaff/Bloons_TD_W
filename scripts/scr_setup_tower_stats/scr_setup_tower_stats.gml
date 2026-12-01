@@ -250,7 +250,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_trickster",
 			tower_sprite: "spr_trickster",
 			butt_sprite: "spr_yoyo_trickster_hero_butt",
-			flavor_text: "",
+			flavor_text: "Hamster that controls yoyos that stay out and rapidly pop bloons. Does many tricks with them.",
 			total_cost: 600,
 			upgrade_cost: 0,
 			range: 150,
@@ -317,11 +317,11 @@ function scr_setup_tower_stats(){
 				],
 				[
 					{
-						keyword: "Lasso",
+						keyword: "Cowgirl",
 						upgrade_cost: 3700
 					},
 					{
-						keyword: "XL Lasso",
+						keyword: "XL Bloon Wrangler",
 						upgrade_cost: 7800
 					}
 				]

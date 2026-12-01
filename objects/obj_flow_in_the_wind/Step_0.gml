@@ -1,1 +1,1 @@
-direction = 345 + scr_wave(-30, 30, cycle_time, 0)
+direction = base_dir + scr_wave(-cycle_strength, cycle_strength, cycle_time, 0)

@@ -468,7 +468,7 @@ function scr_setup_upgrade_stats(){
 					}
 				}
 			},
-			"Lasso": {
+			"Cowgirl": {
 				upgrade_string: "Tangle bloons in lassos. Each can each hold 1000 rbe worth of bloons. Pop bloons half as often.",
 				projectile_replacement: true,
 				upgrade_script: scr_trickster_projectile_replace,
@@ -499,7 +499,7 @@ function scr_setup_upgrade_stats(){
 					}
 				]
 			},
-			"XL Lasso": {
+			"XL Bloon Wrangler": {
 				upgrade_string: "Lassos hold 3x as many bloons.",
 				projectile_replacement: true,
 				upgrade_script: scr_trickster_projectile_replace,

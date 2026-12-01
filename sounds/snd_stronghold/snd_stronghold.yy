@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":226.9257,
+  "duration":226.92572,
   "exportDir":"",
   "name":"snd_stronghold",
   "parent":{

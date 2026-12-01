@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":176.03917,
+  "duration":176.03918,
   "exportDir":"",
   "name":"snd_parade",
   "parent":{
