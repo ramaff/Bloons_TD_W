@@ -19,5 +19,5 @@ var _projectile_stats = [
 
 ang_offset += 45;
 
-scr_create_tower_projectiles(_projectile_stats, x, y, noone, 0, {}, noone);
+scr_create_tower_projectiles(_projectile_stats, x, y, noone, 0, {}, noone, undefined, BASE_ALL_DAMAGE_KEYS);
 

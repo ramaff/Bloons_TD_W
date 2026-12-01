@@ -7,11 +7,7 @@ var _ang_off = hspeed * 12
 
 image_angle = -_ang_off
 
-if hspeed > 0 {
-	image_xscale = abs(image_xscale)	
-} else {
-	image_xscale = -abs(image_xscale)		
-}
+scr_face_direction()
 
 // Inherit the parent event
 event_inherited();

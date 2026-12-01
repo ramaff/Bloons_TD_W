@@ -30,6 +30,9 @@ if hop_height <= 0 {
 	if variable_struct_exists(tower_stats, "damage_keys") {
 		_damage_keys = tower_stats.damage_keys	
 	}
+	if variable_instance_exists(_target, "bloon_stats") {
+		variable_struct_set(_damage_keys, _target.bloon_stats.target_category, true)
+	}
 	
 	scr_create_tower_projectiles(tower_stats.projectile_stats, x, y, _target, 0, {}, id, targeting, _damage_keys)
 }

@@ -1801,7 +1801,6 @@ function scr_setup_bloon_stats(){
 			}
 		},
 		"clown": {
-			"sprite": "spr_special_deliveries_moab",
 			"tack": {
 				"sprite": "spr_tack_bloon",
 				"object": "obj_tack_bloon",

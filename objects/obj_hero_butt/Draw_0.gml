@@ -7,7 +7,7 @@ if !hero_placed {
 	if instance_exists(hero_id) {
 		var _hp_percent = hero_id.tower_stats.health / hero_id.tower_stats.max_health
 		var _xx_offset = 32 + (96 * _hp_percent);
-		var _hero_hp_sprite = spr_hero_hp;
+		var _hero_hp_sprite = spr_jim_hp;
 		if hero_id.tower_stats.tower_sprite = "spr_angry_squirrel" {
 			_hero_hp_sprite = spr_squirrel_hp	
 		}

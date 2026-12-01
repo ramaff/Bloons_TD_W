@@ -35,7 +35,7 @@ if path_position <= 0 {
 
 }
 
-
+scr_face_direction()
 
 tick_down = 1;
 range_boost = 0;

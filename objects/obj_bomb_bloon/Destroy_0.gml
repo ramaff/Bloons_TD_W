@@ -16,7 +16,7 @@ var _projectile_stats = [
 	}
 ]
 
-scr_create_tower_projectiles(_projectile_stats, x, y, noone, 0, {}, tower_id);
+scr_create_tower_projectiles(_projectile_stats, x, y, noone, 0, {}, tower_id, undefined, BASE_ALL_DAMAGE_KEYS);
 
 // Inherit the parent event
 event_inherited();

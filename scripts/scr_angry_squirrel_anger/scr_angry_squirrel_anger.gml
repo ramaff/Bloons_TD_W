@@ -90,6 +90,7 @@ function scr_angry_squirrel_anger(_tower_stats = tower_stats) {
 					if variable_struct_exists(tower_stats, "damage_keys") {
 						_damage_keys = tower_stats.damage_keys	
 					}
+					variable_struct_set(_damage_keys, _target.bloon_stats.target_category, true)
 					
 					var _projectile_stats = [{
 						object: "obj_stick_to_tower_proj",
