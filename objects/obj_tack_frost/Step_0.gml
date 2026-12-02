@@ -32,7 +32,7 @@ if stacks > 0 and bloon_stats.health < (bloon_stats.max_health * ((stacks - 1) /
 		scr_bloon_stat_setup(id, _class, _layer, _path, _properties, _round)
 		path_position = _pos
 		
-		added_speed = 5
+		added_speed = 2
 		event_user(0)
 		consumed_bloons = _transfer_bloons
 		banned = BANNED_EATS_BLOONS

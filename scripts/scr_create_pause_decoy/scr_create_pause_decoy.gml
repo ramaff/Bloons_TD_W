@@ -4,5 +4,6 @@ function scr_create_pause_decoy(_sprite_index, _image_index){
 		image_index = _image_index
 		
 		image_blend = c_gray
+		image_speed = 0
 	}
 }

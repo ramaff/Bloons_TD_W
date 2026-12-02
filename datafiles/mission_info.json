@@ -80,7 +80,7 @@
     },
     "rm_the_high_court": {
         "heroes": ["yoyo_trickster"],
-        "paths": [{"yoyo_trickster": ["Lasso"]}],
+        "paths": [{"yoyo_trickster": ["Cowgirl"]}],
         "added_cash": 600,
         "difficulty": "expert"
     },

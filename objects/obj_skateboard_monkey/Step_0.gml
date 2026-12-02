@@ -35,8 +35,6 @@ if path_position <= 0 {
 
 }
 
-scr_face_direction()
-
 tick_down = 1;
 range_boost = 0;
 current_boosts = {
@@ -125,8 +123,4 @@ for(var _i = 0; _i < array_length(_additional_attacks); _i++) {
 	}	
 }
 
-if hspeed <= 0 {
-	image_xscale = -1;	
-} else {
-	image_xscale = 1;	
-}
+scr_face_direction()

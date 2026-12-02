@@ -5,7 +5,19 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 30, "spread": 45, "cooldown": 0
+			"class": "normal", "layer": "blue", "count": 35, "spread": 45, "cooldown": 0
+		}
+	],
+	[
+		{
+			"round_icon_sprite": "spr_bloon",
+			"round_icon_index": 1
+		},
+		{
+			"class": "normal", "layer": "blue", "count": 30, "spread": 60, "cooldown": 0
+		},
+		{
+			"class": "normal", "layer": "blue", "count": 30, "spread": 60, "cooldown": 10
 		}
 	],
 	[
@@ -18,21 +30,9 @@
 		},
 		{
 			"class": "normal", "layer": "blue", "count": 25, "spread": 60, "cooldown": 10
-		}
-	],
-	[
-		{
-			"round_icon_sprite": "spr_bloon",
-			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 0
-		},
-		{
-			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 10
-		},
-		{
-			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 20
+			"class": "normal", "layer": "blue", "count": 25, "spread": 60, "cooldown": 20
 		}
 	],
 	[
@@ -41,7 +41,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "splitter", "layer": "blue", "count": 25, "spread": 45, "cooldown": 0
+			"class": "splitter", "layer": "blue", "count": 30, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -71,7 +71,7 @@
 			"round_icon_index": 6
 		},
 		{
-			"class": "normal", "layer": "white", "count": 15, "spread": 80, "cooldown": 0
+			"class": "normal", "layer": "white", "count": 25, "spread": 80, "cooldown": 0
 		}
 	],
 	[
@@ -95,10 +95,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "splitter", "layer": "blue", "count": 25, "spread": 60, "cooldown": 0
+			"class": "splitter", "layer": "blue", "count": 30, "spread": 60, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "blue", "count": 25, "spread": 60, "cooldown": 10
+			"class": "splitter", "layer": "blue", "count": 30, "spread": 60, "cooldown": 10
 		},
 		{
 			"class": "snow", "layer": "icy", "count": 2, "spread": 350, "cooldown": 250
@@ -119,10 +119,10 @@
 			"round_icon_index": 6
 		},
 		{
-			"class": "normal", "layer": "white", "count": 22, "spread": 60, "cooldown": 0
+			"class": "normal", "layer": "white", "count": 26, "spread": 60, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "white", "count": 22, "spread": 60, "cooldown": 10
+			"class": "normal", "layer": "white", "count": 26, "spread": 60, "cooldown": 10
 		}
 	],
 	[
@@ -140,10 +140,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "white", "count": 23, "spread": 60, "cooldown": 0
+			"class": "normal", "layer": "white", "count": 28, "spread": 51, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "white", "count": 23, "spread": 60, "cooldown": 10
+			"class": "normal", "layer": "white", "count": 28, "spread": 51, "cooldown": 10
 		},
 		{
 			"class": "snow", "layer": "icy", "count": 5, "spread": 150, "cooldown": 0
@@ -155,7 +155,7 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 21, "spread": 80, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 25, "spread": 65, "cooldown": 0
 		},
 		{
 			"class": "snow", "layer": "icy", "count": 5, "spread": 150, "cooldown": 0
@@ -176,10 +176,10 @@
 			"round_icon_index": 6
 		},
 		{
-			"class": "normal", "layer": "white", "count": 33, "spread": 40, "cooldown": 0
+			"class": "normal", "layer": "white", "count": 35, "spread": 40, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "white", "count": 33, "spread": 40, "cooldown": 10
+			"class": "normal", "layer": "white", "count": 35, "spread": 40, "cooldown": 10
 		}
 	],
 	[
@@ -188,7 +188,7 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 28, "spread": 50, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 35, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -212,7 +212,7 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 33, "spread": 45, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 45, "spread": 37, "cooldown": 0
 		},
 		{
 			"class": "snow", "layer": "icy", "count": 15, "spread": 100, "cooldown": 0
@@ -233,7 +233,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "snow", "layer": "icy", "count": 23, "spread": 75, "cooldown": 0
+			"class": "snow", "layer": "icy", "count": 28, "spread": 60, "cooldown": 0
 		}
 	],
 	[
@@ -251,10 +251,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 26, "spread": 60, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 35, "spread": 49, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 26, "spread": 60, "cooldown": 10
+			"class": "normal", "layer": "zebra", "count": 35, "spread": 49, "cooldown": 10
 		},
 		{
 			"class": "snow", "layer": "icy", "count": 20, "spread": 90, "cooldown": 0
@@ -266,7 +266,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 3, "spread": 300, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 4, "spread": 300, "cooldown": 0
 		}
 	],
 	[
@@ -275,7 +275,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 45, "spread": 30, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 78, "spread": 30, "cooldown": 0
 		},
 		{
 			"class": "snow", "layer": "ball", "count": 1, "spread": 0, "cooldown": 600
@@ -287,10 +287,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 30, "spread": 50, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 45, "spread": 50, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 30, "spread": 50, "cooldown": 10
+			"class": "normal", "layer": "zebra", "count": 45, "spread": 50, "cooldown": 10
 		},
 		{
 			"class": "snow", "layer": "block", "count": 5, "spread": 200, "cooldown": 0
@@ -302,7 +302,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 5, "spread": 250, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 6, "spread": 250, "cooldown": 0
 		}
 	],
 	[
@@ -311,10 +311,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 35, "spread": 45, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 50, "spread": 45, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 35, "spread": 45, "cooldown": 10
+			"class": "normal", "layer": "zebra", "count": 50, "spread": 45, "cooldown": 10
 		},
 		{
 			"class": "snow", "layer": "block", "count": 10, "spread": 100, "cooldown": 0
@@ -326,13 +326,13 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 35, "spread": 45, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 59, "spread": 40, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 35, "spread": 45, "cooldown": 10
+			"class": "normal", "layer": "zebra", "count": 59, "spread": 40, "cooldown": 10
 		},
 		{
-			"class": "snow", "layer": "ball", "count": 1, "spread": 0, "cooldown": 450
+			"class": "snow", "layer": "ball", "count": 1, "spread": 0, "cooldown": 800
 		}
 	],
 	[
@@ -341,10 +341,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 75, "spread": 20, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 120, "spread": 18, "cooldown": 0
 		},
 		{
-			"class": "snow", "layer": "ball", "count": 2, "spread": 600, "cooldown": 300
+			"class": "snow", "layer": "ball", "count": 2, "spread": 600, "cooldown": 600
 		}
 	],
 	[
@@ -353,7 +353,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 7, "spread": 200, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 9, "spread": 200, "cooldown": 0
 		}
 	],
 	[
@@ -371,7 +371,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 120, "spread": 15, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 150, "spread": 15, "cooldown": 0
 		},
 		{
 			"class": "snow", "layer": "ball", "count": 3, "spread": 450, "cooldown": 300
@@ -383,7 +383,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 9, "spread": 200, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 13, "spread": 150, "cooldown": 0
 		},
 		{
 			"class": "snow", "layer": "ball", "count": 3, "spread": 450, "cooldown": 450
@@ -396,6 +396,9 @@
 		},
 		{
 			"class": "tack_frost", "layer": "blue", "count": 1, "spread": 400, "cooldown": 0
+		},
+		{
+			"class": "normal", "layer": "zebra", "count": 150, "spread": 15, "cooldown": 0
 		}
 	],
 	[
@@ -404,10 +407,10 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 180, "spread": 15, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 200, "spread": 15, "cooldown": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 80, "spread": 15, "cooldown": 1505
+			"class": "normal", "layer": "zebra", "count": 100, "spread": 15, "cooldown": 1505
 		}
 	],
 	[
@@ -416,7 +419,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 18, "spread": 100, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 30, "spread": 125, "cooldown": 0
 		}
 	],
 	[
@@ -425,7 +428,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "snow", "layer": "block", "count": 30, "spread": 75, "cooldown": 0
+			"class": "snow", "layer": "block", "count": 35, "spread": 95, "cooldown": 0
 		}
 	],
 	[
@@ -434,7 +437,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "moab", "count": 3, "spread": 450, "cooldown": 0
+			"class": "moab", "layer": "moab", "count": 4, "spread": 750, "cooldown": 0
 		}
 	],
 	[
@@ -443,10 +446,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "mini", "count": 30, "spread": 65, "cooldown": 0
+			"class": "moab", "layer": "mini", "count": 40, "spread": 95, "cooldown": 0
 		},
 		{
-			"class": "snow", "layer": "ball", "count": 7, "spread": 150, "cooldown": 600
+			"class": "snow", "layer": "ball", "count": 7, "spread": 300, "cooldown": 600
 		}
 	]
 ]
