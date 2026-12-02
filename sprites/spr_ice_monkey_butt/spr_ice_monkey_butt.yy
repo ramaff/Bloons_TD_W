@@ -19,7 +19,7 @@
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4c05974d-dc6d-4da1-ae24-af90b1b683e5","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"4c05974d-dc6d-4da1-ae24-af90b1b683e5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"6a560430-02b3-4897-ba96-03d74042fb7c","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"6a560430-02b3-4897-ba96-03d74042fb7c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","blendMode":0,"displayName":"default","isLocked":false,"name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_ice_monkey_butt",

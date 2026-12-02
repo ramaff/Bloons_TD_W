@@ -1387,7 +1387,7 @@ function scr_setup_upgrade_stats(){
 								direction: 0,
 								damage: 0,
 								pierce: 6,
-								bloon_pushback: 0.2
+								bloon_pushback: 0.1
 							}
 						]
 					}
@@ -1432,7 +1432,7 @@ function scr_setup_upgrade_stats(){
 								direction: 0,
 								damage: 0,
 								pierce: 6,
-								bloon_pushback: 0.2
+								bloon_pushback: 0.1
 							}
 						]
 					},
@@ -1647,7 +1647,7 @@ function scr_setup_upgrade_stats(){
 				]
 			},
 			"Snow Crush": {
-				upgrade_string: "Applies heavy snow on to bloons. If bloons are below 4 layers then they are instantly crushed and popped by the snow.",
+				upgrade_string: "Applies heavier snow on to bloons. If bloons are below 3 layers then they are instantly crushed and popped by the snow.",
 				range: 10,
 				projectile_replacement: true,
 				projectile_stats: [
@@ -1669,7 +1669,7 @@ function scr_setup_upgrade_stats(){
 				]
 			},
 			"Snow Monkeys": {
-				upgrade_string: "Applies more snow on to bloons. When crushed one in ten leave a long lasting snow monkey pile, which throws snow balls at bloons.",
+				upgrade_string: "Applies more snow on to bloons, crushing them if they have less than 6 layers. When crushed one in ten leave a long lasting snow monkey pile, which throws snow balls at bloons.",
 				range: 10,
 				projectile_replacement: true,
 				projectile_stats: [

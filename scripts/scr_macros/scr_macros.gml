@@ -14,3 +14,4 @@ enum MENU {
 #macro BASE_ALL_DAMAGE_KEYS {"plain_sight": true, "camo": true, "normal": true}
 
 #macro BANNED_EATS_BLOONS {"snow": {"ball": true, "jack_head": true}, "tack_frost": {"blue": true}}
+#macro FREEZE_COLOR #A8A8FF

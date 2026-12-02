@@ -8,6 +8,8 @@ function scr_draw_applied_bloon_status(){
 	if variable_struct_exists(bloon_stats, "freeze") {
 		if variable_struct_exists(bloon_stats, "freeze_sprite") {
 			draw_sprite(asset_get_index(bloon_stats.freeze_sprite), image_index, x, y)	
+		} else {
+			image_blend = FREEZE_COLOR	
 		}
 	}
 	if variable_struct_exists(bloon_stats, "goop") {

@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_ice_monkey",
   "bboxMode":0,
-  "bbox_bottom":69,
+  "bbox_bottom":71,
   "bbox_left":20,
   "bbox_right":69,
   "bbox_top":7,
@@ -19,7 +19,8 @@
   "height":84,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"9bfa6f89-270a-4fef-a7a2-cd15ba7de628","blendMode":0,"displayName":"default","isLocked":false,"name":"9bfa6f89-270a-4fef-a7a2-cd15ba7de628","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"e7c99b90-8b59-4598-8f41-c106902743c7","blendMode":0,"displayName":"default (2)","isLocked":false,"name":"e7c99b90-8b59-4598-8f41-c106902743c7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"9bfa6f89-270a-4fef-a7a2-cd15ba7de628","blendMode":0,"displayName":"default","isLocked":false,"name":"9bfa6f89-270a-4fef-a7a2-cd15ba7de628","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
   ],
   "name":"spr_ice_monkey",
   "nineSlice":null,

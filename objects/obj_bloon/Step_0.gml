@@ -89,6 +89,9 @@ if variable_struct_exists(bloon_stats, "freeze") {
 		variable_struct_remove(bloon_stats, "freeze_time")
 		speed = bloon_stats.speed;
 		path_speed = bloon_stats.speed;
+		if image_blend = FREEZE_COLOR {
+			image_blend = c_white	
+		}
 	} else {
 		speed = 0;
 		path_speed = 0;
