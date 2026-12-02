@@ -217,6 +217,7 @@ global.tutorials_progress = {
 
 global.start_room = rm_world_1_map
 global.full_game_time = 0;
+global.pause = false;
 
 scr_load_game()
 

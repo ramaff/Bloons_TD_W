@@ -16,10 +16,7 @@ image_index = _indexes - ceil(_indexes * (bloon_stats.health / bloon_stats.max_h
 
 draw_self()
 
-if variable_struct_exists(bloon_stats, "tattered") {
-	draw_sprite(asset_get_index(bloon_stats.tattered_sprite), image_index, x, y)	
-}
-
+scr_draw_applied_bloon_status();
 
 
 

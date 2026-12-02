@@ -1,4 +1,5 @@
 function scr_pause(){
+	global.pause = true
 	with (obj_bloon) {
 		scr_create_pause_decoy(sprite_index, image_index)
 	}
@@ -15,6 +16,7 @@ function scr_pause(){
 }
 
 function scr_unpause() {
+	global.pause = false
 	instance_destroy(obj_pause_decoy)
 	instance_activate_object(obj_bloon)
 	instance_activate_object(obj_monkey)

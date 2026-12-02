@@ -66,7 +66,7 @@ if variable_struct_exists(bloon_stats, "goop") {
 
 if variable_struct_exists(bloon_stats, "snow") {
 	
-	var _move_percent = 1 - ((0.25 + (bloon_stats.snow * 0.25)) / power(2, other.bloon_stats.big_bloon_tier))
+	var _move_percent = 1 - ((0.35 + (bloon_stats.snow * 0.15)) / power(2, other.bloon_stats.big_bloon_tier))
 	_move_percent = max(0, _move_percent);
 	bloon_stats.snow_time--;
 	

@@ -5,7 +5,7 @@ function scr_consume_bloon(){
 function scr_snow_ball_consume_bloon(){
 
 	if bloon_stats.health > other.bloon_stats.layers {
-		bloon_stats.health += other.bloon_stats.layers
+		bloon_stats.health += other.bloon_stats.layers / 2
 		added_speed += sqrt(other.bloon_stats.layers) / 50
 		event_user(0)
 	

@@ -7,3 +7,4 @@ event_inherited();
 
 
 stored_health = 99999;
+tower_id = noone;

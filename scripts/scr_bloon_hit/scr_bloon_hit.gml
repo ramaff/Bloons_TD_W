@@ -227,7 +227,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 		_time = floor(_time / power(2, _bloon.bloon_stats.big_bloon_tier))
 		if _time >= 1 {
 			_bloon.bloon_stats.freeze = _projectile_stats.freeze;
-			_bloon.bloon_stats.freeze_time = _projectile_stats.freeze_time;
+			_bloon.bloon_stats.freeze_time = _time;
 		}
 	}
 	if variable_struct_exists(_projectile_stats, "snow")  {
@@ -374,14 +374,14 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 			if _bloon.bloon_stats.snow > 1 and _bloon.bloon_stats.layers <= _bloon.bloon_stats.snow {
 				global.money += global.cash_flow * max(0, (_bloon.bloon_stats.remaining_value - 1))
 				//if _bloon.bloon_stats.snow > 3 and !irandom(5) {
-				if _bloon.bloon_stats.snow > 3 and (_projectile_stats.pierce mod 5 == 1) {
+				if _bloon.bloon_stats.snow > 3 and (_projectile_stats.pierce mod 10 == 9) {
 					var _tower_stats = {
-						tower_sprite: "spr_snow_monkey", total_cost: 660, upgrade_cost: 0, range: 110,
-						delay: 30, attack_cooldown: 0, attack_angle_offset: 0, stun_resist_add: 100,
+						tower_sprite: "spr_snow_monkey", total_cost: 660, upgrade_cost: 0, range: 130,
+						delay: 59, attack_cooldown: 0, attack_angle_offset: 0, stun_resist_add: 200,
 						projectile_stats: [
 							{
 								sprite: "spr_snow_ball", projectile_count: 1, projectile_spread: 120,
-								direction: 0, pierce: 2, damage: 1, speed: 8, lifespan: 15, freeze: 1, freeze_time: 45
+								direction: 0, pierce: 5, damage: 1, speed: 8, lifespan: 20, freeze: 1, freeze_time: 45, lead_hit: true
 							}
 						],	
 					}

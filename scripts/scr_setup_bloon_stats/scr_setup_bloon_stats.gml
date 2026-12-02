@@ -2511,13 +2511,14 @@ function scr_setup_bloon_stats(){
 				"big_bloon_tier": 1,
 				layers: 9,
 				index: 0,
-				rbe: 25,
+				rbe: 36,
 				health: 3,
 				density: 1,
 				speed: 1.5,
 				metallic: true,
 				metallic_break: false,
 				children: [
+					{"class": "normal", "layer": "white", "properties": ["float to track"]},
 					{"class": "normal", "layer": "white", "properties": ["float to track"]},
 					{"class": "normal", "layer": "white", "properties": ["float to track"]}
 				]
@@ -2529,10 +2530,10 @@ function scr_setup_bloon_stats(){
 				"big_bloon_tier": 2,
 				layers: 54,
 				index: 0,
-				rbe: 145,
+				rbe: 189,
 				health: 45,
 				density: 1,
-				speed: 0.4,
+				speed: 0.6,
 				metallic: true,
 				metallic_break: false,
 				children: [

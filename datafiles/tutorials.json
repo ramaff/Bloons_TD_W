@@ -376,17 +376,17 @@
                 "Icy Blocks are cold, tough, and metallic. They drop several icy bloons when popped."
             ]
         },
-        "20": {
+        "25": {
             "icon": "spr_snow_ball_bloon_icon",
             "text": [
                 "Snow Ball Bloons roll down absorbing any bloons they contact. When absorbing bloons they gain HP and speed. Additionally when popped all the absorbed bloons fly out!"
             ]
         },
-        "30": {
+        "35": {
             "icon": "spr_non_specified_bounty_icon",
             "text": [
                 "Tack Frost celebrates the season.",
-                "Tack Frost absorbs all bloons it runs into. When losing a portion of it's health, a body part will roll down like a snow ball bloon."
+                "Tack Frost absorbs all bloons it runs into when it has lost HP. When losing a portion of it's health, a body part will roll down like a snow ball bloon."
             ]
         }
     },

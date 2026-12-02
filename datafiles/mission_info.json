@@ -64,7 +64,7 @@
     "rm_snow_field": {
         "towers": ["ice_monkey"],
         "added_cash": 500,
-        "difficulty": "intermediate"
+        "difficulty": "advanced"
     },
     "rm_house_on_the_hill": {
         "towers": [],

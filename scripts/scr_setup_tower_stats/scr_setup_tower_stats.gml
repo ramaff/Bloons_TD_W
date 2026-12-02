@@ -1124,7 +1124,7 @@ function scr_setup_tower_stats(){
 					direction: 0,
 					damage: 1,
 					pierce: 30,
-					size: 0.5,
+					size: 0.55,
 					freeze: 1,
 					freeze_time: 45,
 				}

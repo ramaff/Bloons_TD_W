@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"towers",
-    "path":"folders/Sprites/towers.yy",
+    "name":"garden",
+    "path":"folders/Sprites/towers/garden.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
