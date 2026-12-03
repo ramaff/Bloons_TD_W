@@ -1,7 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
 
-if room == rm_world_1_map || room == rm_world_1b_map || room == rm_world_1_5_map || room == rm_world_2_map || room == rm_world_2_5_map || room == rm_world_3_map {
+if variable_struct_exists(world_strings, room_get_name(room)) and room != rm_menu {
 	global.start_room = room
 	
 	var _i = 0;
@@ -17,4 +17,6 @@ if room == rm_world_1_map || room == rm_world_1b_map || room == rm_world_1_5_map
 	
 	scr_calc_monkey_money()
 	scr_save_game()
+	
+	instance_create_depth(0, 0, depth, obj_world_map_butts)
 }

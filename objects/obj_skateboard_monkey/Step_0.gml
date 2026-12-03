@@ -123,4 +123,5 @@ for(var _i = 0; _i < array_length(_additional_attacks); _i++) {
 	}	
 }
 
+speed = path_speed
 scr_face_direction()

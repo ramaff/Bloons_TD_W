@@ -1,2 +1,4 @@
 global.menu = MENU.world_map
-room_goto(global.previous_room)
+if room == rm_menu {
+	room_goto(global.previous_room)
+}

@@ -377,7 +377,6 @@ function scr_setup_bloon_stats(){
 			}
 		},
 		"static": {
-			"sprite": "spr_red_static_bloon",
 			"object": "obj_static_bloon",
 			"properties": ["shielded"],
 			"red": {
@@ -559,6 +558,7 @@ function scr_setup_bloon_stats(){
 			}
 		},
 		"deflation": {
+			"off_track": true,
 			"object": "obj_deflation_bloon",
 			"sprite": "spr_big_deflation_bloon",
 			"big_bloon_tier": 1,
@@ -1860,6 +1860,7 @@ function scr_setup_bloon_stats(){
 			},
 		},
 		"bee": {
+			"off_track": true,
 			"sprite": "spr_bee_bloon",
 			"object": "obj_bee_bloon",
 			"big_bloon_tier": 1,
@@ -2435,16 +2436,17 @@ function scr_setup_bloon_stats(){
 			}
 		},
 		"golden": {
+			"off_track": true,
 			sprite: "spr_golden_bloon",
 			"icon_sprite": "spr_non_specified_bounty_icon",
 			"object": "obj_golden_bloon",
 			"golden": {
 				sprite: "spr_golden_bloon",
 				"big_bloon_tier": 2,
-				layers: 500,
-				rbe: 500,
+				layers: 999,
+				rbe: 999,
 				damage: 0,
-				health: 500,
+				health: 999,
 				density: 1,
 				speed: 1.8,
 			},
@@ -2467,6 +2469,7 @@ function scr_setup_bloon_stats(){
 				]
 			},
 			"paper_lantern": {
+				"off_track": true,
 				"big_bloon_tier": 2,
 				"object": "obj_paper_lantern_bloon",
 				sprite: "spr_paper_lantern_bloon",
@@ -2594,49 +2597,49 @@ function scr_setup_bloon_stats(){
 				sprite: "spr_belated_birthday_bloon",
 				"object": "obj_belated_birthday_bloon",
 				layers: 1000, rbe: 1000, health: 1000, "big_bloon_tier": 4,
-				damage: 2, density: 1, speed: 0.6,
+				damage: 2, density: 1, speed: 0.6
 			},
 			"blue": {
 				sprite: "spr_belated_birthday_bloon_blue",
 				"object": "obj_belated_birthday_bloon",
 				layers: 2000, rbe: 2000, health: 2000, "big_bloon_tier": 4,
-				damage: 4, density: 1, speed: 0.7,
+				damage: 4, density: 1, speed: 0.7
 			},
 			"green": {
 				sprite: "spr_belated_birthday_bloon_green",
 				"object": "obj_belated_birthday_bloon",
 				layers: 3000, rbe: 3000, health: 3000, "big_bloon_tier": 4,
-				damage: 6, density: 1, speed: 0.8,
+				damage: 6, density: 1, speed: 0.8
 			},
 			"yellow": {
 				sprite: "spr_belated_birthday_bloon_yellow",
 				"object": "obj_belated_birthday_bloon",
 				layers: 4500, rbe: 4500, health: 4500, "big_bloon_tier": 5,
-				damage: 8, density: 1, speed: 0.9,
+				damage: 8, density: 1, speed: 0.9
 			},
 			"pink": {
 				sprite: "spr_belated_birthday_bloon_pink",
 				"object": "obj_belated_birthday_bloon",
 				layers: 6000, rbe: 6000, health: 6000, "big_bloon_tier": 5,
-				damage: 10, density: 1, speed: 1,
+				damage: 10, density: 1, speed: 1
 			},
 			"rainbow": {
 				sprite: "spr_belated_birthday_bloon_pink",
 				"object": "obj_belated_birthday_bloon",
 				layers: 13500, rbe: 13500, health: 13500, "big_bloon_tier": 6,
-				damage: 15, density: 1, speed: 1,
+				damage: 15, density: 1, speed: 1
 			},
 			"candle": {
 				sprite: "spr_birthday_candle_bloon",
 				object: "obj_birthday_candle_bloon",
 				layers: 10500, rbe: 10500, health: 7500, "big_bloon_tier": 6,
-				damage: 15, density: 1, speed: 0.15,
+				damage: 15, density: 1, speed: 0.15
 			},
 			"wish": {
 				sprite: "spr_lesser_wish_bloon",
 				"object": "obj_wish_bloon",
 				layers: 5500, rbe: 5500, health: 5500, "big_bloon_tier": 5,
-				damage: 45, density: 1, speed: 1.66,
+				damage: 45, density: 1, speed: 1.66
 			}
 		},
 		"party": {
@@ -2650,8 +2653,8 @@ function scr_setup_bloon_stats(){
 			"birthday_boy": {
 				sprite: "spr_real_birthday_boy_bloon",
 				"object": "obj_party_bloon",
-				layers: 8700, rbe: 6700, health: 6700, "big_bloon_tier": 5,
-				damage: 45, density: 1, speed: 0.6,
+				layers: 13700, rbe: 6700, health: 6700, "big_bloon_tier": 6,
+				damage: 30, density: 1, speed: 0.6,
 			}
 		}
 	}

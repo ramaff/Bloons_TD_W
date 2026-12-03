@@ -7,11 +7,12 @@ event_inherited();
 
 if bloon_stats.health < bloon_stats.max_health {
 	var _amt = bloon_stats.max_health - bloon_stats.health
-	global.money += _amt * 2;
+	var _cash_amt = _amt * 3 * global.cash_flow;
+	global.money += _cash_amt;
 	bloon_stats.health += _amt;
 
 	with instance_create_depth(x - 10 + random(20), y - 10 + random(20), -100, obj_text) {
-		text = $"+${_amt * 2}";
+		text = $"+${_cash_amt}";
 	}
 }
 

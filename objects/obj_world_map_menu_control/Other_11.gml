@@ -1,3 +1,10 @@
+
+with instance_create_depth(400, 300, depth, obj_wip_monkey) {
+	sprite_index = spr_wip_bloon	
+}
+
+exit;
+
 var _classes = struct_get_names(global.bloon_stats)
 
 var _m = 4

@@ -11,7 +11,8 @@ enum MENU {
 	shop_1,
 	shop_3
 }
-#macro BASE_ALL_DAMAGE_KEYS {"plain_sight": true, "camo": true, "normal": true}
 
+// Careful b/c a new struct is defined each time when using macros
+#macro BASE_ALL_DAMAGE_KEYS {"plain_sight": true, "camo": true, "normal": true}
 #macro BANNED_EATS_BLOONS {"snow": {"ball": true, "jack_head": true}, "tack_frost": {"blue": true}}
 #macro FREEZE_COLOR #A8A8FF

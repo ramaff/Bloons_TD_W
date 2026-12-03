@@ -412,11 +412,11 @@
         "40": {
             "icon": "spr_non_specified_bounty_icon",
             "text": [
-                "The birthday boy will soon appear! The bloon loudly proclaims.",
+                "The birthday boy will soon appear! The party bloon loudly proclaims.",
                 "The pit in Jim's chest grows."
             ]
         },
-        "43": {
+        "44": {
             "icon": "spr_ddt_icon",
             "text": [
                 "Dark Dirigible Titans are camo, lead, and very fast. They drop 2 camo tattered ceramics and 2 tattered lead blocks when popped."

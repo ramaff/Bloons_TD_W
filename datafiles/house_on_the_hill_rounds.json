@@ -5,7 +5,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 40, "spread": 50, "cooldown": 0
+			"class": "normal", "layer": "blue", "count": 45, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -14,7 +14,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 50, "spread": 40, "cooldown": 0
+			"class": "normal", "layer": "blue", "count": 60, "spread": 35, "cooldown": 0
 		}
 	],
 	[
@@ -23,16 +23,16 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "normal", "layer": "green", "count": 40, "spread": 50, "cooldown": 0
+			"class": "normal", "layer": "green", "count": 45, "spread": 45, "cooldown": 0
 		}
 	],
 	[
 		{
 			"round_icon_sprite": "spr_tattered_bloon_icon",
-			"round_icon_index": 2
+			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 40, "spread": 50, "cooldown": 0,
+			"class": "normal", "layer": "blue", "count": 60, "spread": 35, "cooldown": 0,
 			"properties": ["tattered"]
 		}
 	],
@@ -42,7 +42,7 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "deflation", "layer": "blue", "count": 18, "spread": 60, "cooldown": 0
+			"class": "deflation", "layer": "blue", "count": 25, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -51,7 +51,7 @@
 			"round_icon_index": 3
 		},
 		{
-			"class": "normal", "layer": "yellow", "count": 40, "spread": 50, "cooldown": 0
+			"class": "normal", "layer": "yellow", "count": 45, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -206,7 +206,7 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 45, "spread": 45, "cooldown": 0,
+			"class": "splitter", "layer": "pink", "count": 60, "spread": 35, "cooldown": 0,
 			"properties": ["regrow"]
 		}
 	],
@@ -216,7 +216,7 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "normal", "layer": "pink", "count": 55, "spread": 30, "cooldown": 0,
+			"class": "normal", "layer": "pink", "count": 90, "spread": 15, "cooldown": 0,
 			"properties": ["camo"]
 		}
 	],
@@ -226,7 +226,7 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "normal", "layer": "pink", "count": 85, "spread": 15, "cooldown": 0,
+			"class": "normal", "layer": "pink", "count": 90, "spread": 15, "cooldown": 0,
 			"properties": ["shielded"]
 		}
 	],
@@ -265,7 +265,7 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 50, "spread": 30, "cooldown": 0,
+			"class": "normal", "layer": "zebra", "count": 70, "spread": 30, "cooldown": 0,
 			"properties": ["camo"]
 		}
 	],
@@ -275,7 +275,7 @@
 			"round_icon_index": 7
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 60, "spread": 30, "cooldown": 0,
+			"class": "normal", "layer": "zebra", "count": 70, "spread": 30, "cooldown": 0,
 			"properties": ["shielded"]
 		}
 	],
@@ -314,7 +314,7 @@
 			"round_icon_index": 8
 		},
 		{
-			"class": "normal", "layer": "rainbow", "count": 55, "spread": 30, "cooldown": 0,
+			"class": "normal", "layer": "rainbow", "count": 60, "spread": 30, "cooldown": 0,
 			"properties": ["camo"]
 		}
 	],
@@ -392,10 +392,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "moab", "layer": "rocket", "count": 9, "spread": 150, "cooldown": 0
+			"class": "moab", "layer": "rocket", "count": 12, "spread": 150, "cooldown": 0
 		},
 		{
-			"class": "moab", "layer": "rocket", "count": 4, "spread": 150, "cooldown": 975
+			"class": "moab", "layer": "rocket", "count": 5, "spread": 150, "cooldown": 1275
 		}
 	],
 	[
@@ -409,20 +409,24 @@
 	],
 	[
 		{
+			"round_icon_sprite": "spr_zap_icon",
+			"round_icon_index": 0
+		},
+		{
+			"class": "moab", "layer": "zap", "count": 6, "spread": 240, "cooldown": 400
+		},
+		{
+			"class": "moab", "layer": "moab", "count": 16, "spread": 150, "cooldown": 0,
+			"properties": ["shielded"]
+		}
+	],
+	[
+		{
 			"round_icon_sprite": "spr_ddt_icon",
 			"round_icon_index": 0
 		},
 		{
 			"class": "moab", "layer": "ddt", "count": 3, "spread": 180, "cooldown": 0
-		}
-	],
-	[
-		{
-			"round_icon_sprite": "spr_zap_icon",
-			"round_icon_index": 0
-		},
-		{
-			"class": "moab", "layer": "zap", "count": 6, "spread": 300, "cooldown": 0
 		}
 	],
 	[
@@ -434,7 +438,7 @@
 			"class": "party", "layer": "birthday_boy", "count": 1, "spread": 0, "cooldown": 0
 		},
 		{
-			"class": "moab", "layer": "zomg", "count": 2, "spread": 450, "cooldown": 990
+			"class": "moab", "layer": "zomg", "count": 2, "spread": 450, "cooldown": 1350
 		}
 	]
 ]

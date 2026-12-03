@@ -38,3 +38,5 @@ world_strings = {
 	"rm_world_3b_map": "transition 3:-1",
 	"rm_world_minus_1_map": "world -1"
 }
+
+instance_create_depth(0, 0, depth, obj_world_map_butts)

@@ -2,6 +2,7 @@
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
 function scr_spawn_flower(){
 	var _sun_cost = 100
+	var _thorns = 60
 	var _tow_sprite = choose("spr_flower", "spr_flower_blue", "spr_flower_cyan", "spr_flower_green", "spr_flower_orange", "spr_flower_pink", "spr_flower_purp", "spr_flower_yellow")
 	var _tower_stats = {
 		tower_sprite: _tow_sprite, total_cost: 660, upgrade_cost: 0, range: 90,
@@ -22,13 +23,14 @@ function scr_spawn_flower(){
 	]
 	if variable_struct_exists(tower_stats.active_upgrades, "Garden Warfare") {
 		_sun_cost = 300
+		_thorns = 75
 		_tower_stats = {
 			tower_sprite: _tow_sprite, total_cost: 660, upgrade_cost: 0, range: 110,
-			delay: 45, attack_cooldown: 0, attack_angle_offset: 0, stun_resist_add: 500,
+			delay: 48, attack_cooldown: 0, attack_angle_offset: 0, stun_resist_add: 500,
 			projectile_stats: [
 				{
 					sprite: "spr_needle", projectile_count: 6, projectile_spread: 60,
-					direction: 0, pierce: 2, damage: 1, speed: 12, lifespan: 60, angular_velocity: 6,
+					direction: 0, pierce: 2, damage: 1, speed: 12, lifespan: 40, angular_velocity: 9,
 					stay_pointed: true
 				}
 			],	
@@ -50,7 +52,7 @@ function scr_spawn_flower(){
 		var _coords = scr_get_flower_2x2_tile(x - 16, y - 16, tower_stats.range)
 		if _coords != - 1 {
 			with instance_create_depth(_coords[0], _coords[1], depth - 1, obj_flower) {
-				thorns = 60;
+				thorns = _thorns;
 				tower_stats = _tower_stats
 				_flower_id = id;
 				tower_stats.id = other.tower_stats.id;

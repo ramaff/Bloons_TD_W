@@ -1,4 +1,7 @@
 
+instance_create_depth(400, 300, depth, obj_wip_monkey)
+
+exit;
 //var _towers = [""]
 var _towers = struct_get_names(global.towers_progress)
 var _heroes = struct_get_names(global.heroes_progress)

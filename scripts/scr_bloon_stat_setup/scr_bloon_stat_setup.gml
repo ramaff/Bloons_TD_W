@@ -86,7 +86,7 @@ function scr_bloon_stat_setup(_bloon = self, _class = "normal", _layer = "red", 
 		//variable_struct_set(_bloon.bloon_stats, "tattered_sprite", _class_stats.tattered_sprite)
 	}
 	
-	if variable_struct_exists(_bloon.bloon_stats, "off_track") || _class = "deflation" || _class = "bee" || _class = "golden" || (_class = "firey" and _layer = "paper_lantern") {
+	if variable_struct_exists(_bloon.bloon_stats, "off_track") {
 		//_bloon.sprite_index = spr_big_deflation_bloon;
 		var _target = instance_create_depth(x, y, depth, obj_bloon_target);
 		with(_target) {
@@ -96,6 +96,8 @@ function scr_bloon_stat_setup(_bloon = self, _class = "normal", _layer = "red", 
 			y = path_get_y(_path, 0)
 		}
 		_bloon.target = _target
+		_bloon.speed = _bloon.bloon_stats.speed
+		_bloon.path_speed = _bloon.speed
 	} else if variable_struct_exists(_bloon.bloon_stats, "float to track") {
 		scr_float_to_track_setup(_bloon, _path, _xx, _yy)
 	} else if _path != -1 and !variable_struct_exists(_bloon.bloon_stats, "none_path") {
