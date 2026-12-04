@@ -984,10 +984,10 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_bongo_monkey",
 			tower_object: "obj_bongo_monkey",
 			butt_sprite: "spr_bongo_tower_butt",
-			flavor_text: "Bloons popped in range give extra cash when popped.",
+			flavor_text: "1 in 4 bloons popped in range give extra cash when popped.",
 			total_cost: 750,
 			upgrade_cost: 0,
-			range: 90,
+			range: 100,
 			delay: 2,
 			attack_cooldown: 0,
 			attack_angle_offset: 0,
@@ -1006,7 +1006,7 @@ function scr_setup_tower_stats(){
 			total_cost: 1200,
 			upgrade_cost: 0,
 			range: 90,
-			delay: 2,
+			delay: 4,
 			attack_cooldown: 0,
 			attack_angle_offset: 0,
 			max_count: 1,
@@ -1016,8 +1016,10 @@ function scr_setup_tower_stats(){
 			camo_detection: true,
 			projectile_stats: [
 				{
-					sprite: "spr_spray_paint_red",
-					pierce: 2,
+					sprite: "spr_spray_paint",
+					projectile_count: 3,
+					projectile_spread: 120,
+					pierce: 6,
 					damage: 0,
 					speed: 13,
 					lifespan: 10,
@@ -1025,33 +1027,8 @@ function scr_setup_tower_stats(){
 					lead_hit: true,
 					paint: 1,
 					paint_time: 120,
-					make_over: true
-				},
-				{
-					sprite: "spr_spray_paint_blue",
-					pierce: 2,
-					damage: 0,
-					speed: 13,
-					direction: 120,
-					lifespan: 10,
-					camo_detection: true,
-					lead_hit: true,
-					paint: 1,
-					paint_time: 120,
-					make_over: true
-				},
-				{
-					sprite: "spr_spray_paint_green",
-					pierce: 2,
-					damage: 0,
-					speed: 13,
-					direction: 240,
-					lifespan: 10,
-					camo_detection: true,
-					lead_hit: true,
-					paint: 1,
-					paint_time: 120,
-					make_over: true
+					make_over: true,
+					image_blend: c_red
 				}
 			],
 			upgrades: []

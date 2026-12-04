@@ -13,11 +13,6 @@ function scr_track_end_bloon_check(_bloon_stats = bloon_stats){
 	
 		var _hero_number = global.hero_hit mod max(1, (instance_number(obj_hero)))
 	
-		if !instance_exists(obj_hero) {
-			if !instance_exists(obj_lose_indication) {
-				instance_create_depth(10, 600, -500, obj_lose_indication)
-			}
-		}
 		var _damage = 1;
 		if variable_struct_exists(_bloon_stats, "rbe") {
 			_damage = _bloon_stats.rbe
@@ -28,38 +23,47 @@ function scr_track_end_bloon_check(_bloon_stats = bloon_stats){
 		if variable_struct_exists(_bloon_stats, "damage") {
 			_damage = _bloon_stats.damage	
 		}
+		
+		if _damage > 0 {
+			
+			if !instance_exists(obj_hero) {
+				if !instance_exists(obj_lose_indication) {
+					instance_create_depth(10, 600, -500, obj_lose_indication)
+				}
+			}
 	
-		with (obj_hero) {
-			if variable_struct_exists(tower_stats, "stat_boosts") {
-				if variable_struct_exists(tower_stats.active_upgrades, "Instigator") {
-					if !variable_struct_exists(tower_stats.stat_boosts, "angry_boost") || variable_struct_exists(tower_stats.stat_boosts, "instigation") {
-						_hero_number = 0
-						global.hero_hit--;
-					}
-				}
-			}
-			if _hero_number = 0 {
-				tower_stats.health -= _damage
-				with instance_create_depth(x, y, -100, obj_text) {
-					text = "-" + string(_damage);	
-				}
-				if variable_struct_exists(tower_stats, "damage_scripts") {
-					for(var _i = 0; _i < array_length(tower_stats.damage_scripts); _i++) {
-						script_execute(tower_stats.damage_scripts[_i])
-					}
-				}
-				global.hero_hit++;
-			}
-			_hero_number--;
-			if tower_stats.health <= 0 {
-				with (obj_tower_tile) {
-					if instance_exists(tower_id) {
-						if tower_id = other.id {
-							instance_destroy()
+			with (obj_hero) {
+				if variable_struct_exists(tower_stats, "stat_boosts") {
+					if variable_struct_exists(tower_stats.active_upgrades, "Instigator") {
+						if !variable_struct_exists(tower_stats.stat_boosts, "angry_boost") || variable_struct_exists(tower_stats.stat_boosts, "instigation") {
+							_hero_number = 0
+							global.hero_hit--;
 						}
 					}
 				}
-				instance_destroy();	
+				if _hero_number = 0 {
+					tower_stats.health -= _damage
+					with instance_create_depth(x, y, -100, obj_text) {
+						text = "-" + string(_damage);	
+					}
+					if variable_struct_exists(tower_stats, "damage_scripts") {
+						for(var _i = 0; _i < array_length(tower_stats.damage_scripts); _i++) {
+							script_execute(tower_stats.damage_scripts[_i])
+						}
+					}
+					global.hero_hit++;
+				}
+				_hero_number--;
+				if tower_stats.health <= 0 {
+					with (obj_tower_tile) {
+						if instance_exists(tower_id) {
+							if tower_id = other.id {
+								instance_destroy()
+							}
+						}
+					}
+					instance_destroy();	
+				}
 			}
 		}
 	

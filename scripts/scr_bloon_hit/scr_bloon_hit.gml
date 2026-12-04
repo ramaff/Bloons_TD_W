@@ -37,10 +37,10 @@ function scr_apply_damage_to_bloon(_bloon_stats, _damage, _round, _bloon = noone
 			if instance_exists(obj_bongo_monkey) and _gimme > 0 {
 				var _ogxx = x;
 				var _ogyy = y
-				if random(2 / _gimme) <= 1 {
+				if random(4 / _gimme) <= 1 {
 					with (obj_bongo_monkey) {
 						if point_distance(x, y, _ogxx, _ogyy) < tower_stats.range {
-							global.money += _gimme / 2
+							global.money += 1
 							with instance_create_depth(x - 10 + random(20), y - 10 + random(20), depth - 10, obj_text) {
 								text = "+$1";
 							}
@@ -279,7 +279,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 			_bloon.path_speed = _bloon.speed
 		} */
 		if variable_struct_exists(_projectile_stats, "make_over") and !variable_struct_exists(_bloon.bloon_stats, "make_over") {
-			if _bloon.bloon_stats.big_bloon_tier <= 2 {
+			if _bloon.bloon_stats.big_bloon_tier <= 2 and !irandom(4) {
 				var _target_layer = _projectile_stats.targeting
 				var _class_stats = struct_get(global.bloon_stats, _class)
 				if variable_struct_exists(_class_stats, _target_layer) {

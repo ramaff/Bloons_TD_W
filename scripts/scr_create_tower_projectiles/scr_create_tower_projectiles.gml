@@ -101,6 +101,9 @@ function scr_create_tower_projectiles(_projectile_stats, _xx = x, _yy = y, _targ
 			
 				projectile_stats.bloons_hit = {}
 			
+				if variable_struct_exists(projectile_stats, "image_blend") {
+					image_blend = projectile_stats.image_blend
+				}
 				if !variable_struct_exists(projectile_stats, "image_angle") {
 					image_angle = direction
 				}

@@ -11,6 +11,7 @@ var _tower = scr_stun_closest_individual(1300)
 
 if instance_exists(_tower) {
 	
+	/*
 	with(obj_projectile) {
 		var _dist = distance_to_point(_xx, _yy)
 		var _ang = point_direction(x, y, _xx, _yy);
@@ -18,7 +19,7 @@ if instance_exists(_tower) {
 			image_angle = _ang
 		}
 		scr_split_projectile_bad()
-	}
+	} */
 
 	with (obj_normal_bloon) {
 		var _dir = point_direction(x, y, _xx, _yy);

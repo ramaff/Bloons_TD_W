@@ -1,7 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
 
-var _potency = floor(bloon_stats.layers + sqrt(bloon_stats.rbe - bloon_stats.layers))
+var _potency = floor(bloon_stats.layers + sqrt(max(0, bloon_stats.rbe - bloon_stats.layers)))
 var _target = scr_bloon_projectile_target(100 + sqrt(_potency), x, y)
 
 if instance_exists(_target) {

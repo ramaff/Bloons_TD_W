@@ -3,6 +3,6 @@
 
 function scr_spray_paint_spray(){
 
-	tower_stats.attack_angle_offset += 25;
+	tower_stats.attack_angle_offset += 42.5;
 
 }

@@ -2,13 +2,13 @@
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
 function scr_bloon_stat_setup(_bloon = self, _class = "normal", _layer = "red", _path = pth_bloon_academia, _properties = [], _round = 0, _xx = x, _yy = y) {
 
-	var _class_stats = struct_get(global.bloon_stats, _class)
+	var _class_stats = variable_clone(struct_get(global.bloon_stats, _class))
 	
 
 	_bloon.bloon_stats = variable_clone(struct_get(_class_stats, _layer))
 	_bloon.bloon_stats.round = _round;
 	
-	_bloon.bloon_stats = scr_merge_struct(_bloon.bloon_stats, _class_stats)
+	_bloon.bloon_stats = scr_merge_struct(_class_stats, _bloon.bloon_stats)
 	
 	_bloon.bloon_stats.class = _class
 	_bloon.bloon_stats.layer = _layer
@@ -45,10 +45,11 @@ function scr_bloon_stat_setup(_bloon = self, _class = "normal", _layer = "red", 
 		_bloon.bloon_stats.big_bloon_tier = 0;	
 	}
 
-	if variable_struct_exists(_class_stats, "sprite") and !variable_struct_exists(_bloon.bloon_stats, "sprite") {
+	/*if variable_struct_exists(_class_stats, "sprite") and !variable_struct_exists(_bloon.bloon_stats, "sprite") {
 		_bloon.bloon_stats.sprite = _class_stats.sprite
 		_bloon.sprite_index = asset_get_index(_class_stats.sprite);
-	}
+	}*/
+	_bloon.sprite_index = asset_get_index(_bloon.bloon_stats.sprite);
 	if variable_struct_exists(_bloon.bloon_stats, "regrow")  {
 		_bloon.bloon_stats.sprite = "spr_regrow_bloon"
 		if _class = "splitter" {
@@ -115,13 +116,13 @@ function scr_bloon_stat_setup(_bloon = self, _class = "normal", _layer = "red", 
 		if variable_struct_exists(_bloon.bloon_stats, "shielded_sprite") {
 			_bloon.sprite_index = asset_get_index(_bloon.bloon_stats.shielded_sprite);
 		}
-		_bloon.bloon_stats.shield_health = floor(_bloon.bloon_stats.layers + sqrt(_bloon.bloon_stats.rbe - _bloon.bloon_stats.layers))
+		_bloon.bloon_stats.shield_health = floor(_bloon.bloon_stats.layers + sqrt(max(0, _bloon.bloon_stats.rbe - _bloon.bloon_stats.layers)))
 		if _class == "static" {
 			_bloon.bloon_stats.shield_health += _bloon.bloon_stats.shield_health
 		}
 	}
 	
-	_bloon.depth = -sqrt(_bloon.bloon_stats.layers)
+	_bloon.depth = -sqrt(max(0, _bloon.bloon_stats.layers))
 	if variable_struct_exists(_bloon.bloon_stats, "big_bloon_tier") {
 		_bloon.depth = -(10 * _bloon.bloon_stats.big_bloon_tier)
 	}

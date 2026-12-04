@@ -15,4 +15,10 @@ targeting_options_order = {
 	"pink": "rainbow",
 	"rainbow": "red"
 }
-
+colors = {
+	"red": c_red,
+	"blue": c_blue,
+	"green": c_green,
+	"yellow": c_yellow,
+	"pink": c_fuchsia
+}
