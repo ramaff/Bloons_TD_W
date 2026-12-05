@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.956689,
+  "duration":0.95668936,
   "exportDir":"",
   "name":"squirrel_angry",
   "parent":{

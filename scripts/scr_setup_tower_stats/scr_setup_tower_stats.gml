@@ -105,7 +105,7 @@ function scr_setup_tower_stats(){
 			]
 		},
 		"angry_squirrel": {
-			tower_object: "obj_hero",
+			tower_object: "obj_angry_squirrel",
 			tower_sprite: "spr_angry_squirrel",
 			butt_sprite: "spr_angry_squirrel_hero_butt",
 			flavor_text: "Throws acorns. When losing HP becomes mad. While mad, shoots and recovers from stun 5x faster.",

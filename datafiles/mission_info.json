@@ -12,6 +12,7 @@
     },
     "rm_autumn_acres": {
         "towers": ["assassin_monkey"],
+        "added_cash": 10000,
         "difficulty": "beginner"
     },
     "rm_graveyard": {

@@ -115,7 +115,9 @@ function scr_angry_squirrel_anger(_tower_stats = tower_stats) {
 		}
 	}
 	//var _boost_length = array_length(_tower_stats.stat_boosts)
-	
+	if !variable_struct_exists(_tower_stats.stat_boosts, "angry_boost") {
+		scr_play_sound(squirrel_angry)
+	}
 	variable_struct_set(_tower_stats.stat_boosts, "angry_boost", _anger_boost)
 	//_tower_stats.stat_boosts.angry_boost = _anger_boost
 
