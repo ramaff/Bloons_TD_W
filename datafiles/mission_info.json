@@ -87,7 +87,7 @@
     "rm_rubber_valley": {
         "heroes": ["clown_monkey"],
         "paths": [{"clown_monkey": ["Triple Shot Bloons"]}],
-        "added_cash": 600,
+        "added_cash": 700,
         "difficulty": "expert"
     }
 }

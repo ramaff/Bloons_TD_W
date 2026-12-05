@@ -5,6 +5,10 @@
 	
 //}
 
+if global.pause {
+	exit	
+}
+
 if global.round < 1 {
 	exit;	
 }

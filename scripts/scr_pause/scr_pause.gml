@@ -1,25 +1,26 @@
+#macro PAUSED_OBJECTS [obj_bloon, obj_tower_parent, obj_tower_item, obj_damage_dealer, obj_in_mission_controllers]
+
 function scr_pause(){
 	global.pause = true
-	with (obj_bloon) {
-		scr_create_pause_decoy(sprite_index, image_index)
+	var _paused_obj_count = array_length(PAUSED_OBJECTS)
+	var _i;
+	for(_i = 0; _i < _paused_obj_count; _i++) {
+		var _obj = PAUSED_OBJECTS[_i]
+		with (_obj) {
+			scr_create_pause_decoy(sprite_index, image_index)
+		}
+		instance_deactivate_object(_obj)
 	}
-	with (obj_tower_parent) {
-		scr_create_pause_decoy(sprite_index, image_index)
-	}
-	with (obj_damage_dealer) {
-		scr_create_pause_decoy(sprite_index, image_index)
-	}
-	instance_deactivate_object(obj_bloon)	
-	instance_deactivate_object(obj_tower_parent)
-	instance_deactivate_object(obj_damage_dealer)
-	instance_deactivate_object(obj_in_mission_controllers)
 }
 
 function scr_unpause() {
 	global.pause = false
 	instance_destroy(obj_pause_decoy)
-	instance_activate_object(obj_bloon)
-	instance_activate_object(obj_tower_parent)
-	instance_activate_object(obj_damage_dealer)
-	instance_activate_object(obj_in_mission_controllers)
+	
+	var _paused_obj_count = array_length(PAUSED_OBJECTS)
+	var _i;
+	for(_i = 0; _i < _paused_obj_count; _i++) {
+		var _obj = PAUSED_OBJECTS[_i]
+		instance_activate_object(_obj)
+	}
 }

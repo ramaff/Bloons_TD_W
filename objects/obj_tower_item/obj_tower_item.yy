@@ -1,20 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_bloon_academia_control",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_tower_item",
+  "eventList":[],
   "managed":true,
-  "name":"obj_bloon_academia_control",
+  "name":"obj_tower_item",
   "overriddenProperties":[],
   "parent":{
-    "name":"Controllers",
-    "path":"folders/Objects/Controllers.yy",
+    "name":"Tower or Road Items",
+    "path":"folders/Objects/Towers/Tower or Road Items.yy",
   },
-  "parentObjectId":{
-    "name":"obj_mission_control",
-    "path":"objects/obj_mission_control/obj_mission_control.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

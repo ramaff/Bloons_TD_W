@@ -8,10 +8,13 @@
   "name":"obj_road_spikes",
   "overriddenProperties":[],
   "parent":{
-    "name":"Road Items",
-    "path":"folders/Objects/Towers/Road Items.yy",
+    "name":"Tower or Road Items",
+    "path":"folders/Objects/Towers/Tower or Road Items.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_tower_item",
+    "path":"objects/obj_tower_item/obj_tower_item.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
