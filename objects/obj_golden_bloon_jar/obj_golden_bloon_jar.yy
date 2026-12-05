@@ -12,8 +12,8 @@
     "path":"folders/Objects/Towers.yy",
   },
   "parentObjectId":{
-    "name":"obj_monkey",
-    "path":"objects/obj_monkey/obj_monkey.yy",
+    "name":"obj_goodie",
+    "path":"objects/obj_goodie/obj_goodie.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

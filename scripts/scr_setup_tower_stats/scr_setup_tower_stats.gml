@@ -931,7 +931,7 @@ function scr_setup_tower_stats(){
 			
 		},
 		"supply_drop": {
-			tower_object: "obj_monkey",
+			tower_object: "obj_goodie",
 			tower_sprite: "spr_supply_drop_pad",
 			butt_sprite: "spr_supply_drop_butt",
 			flavor_text: "Gives $200 every 2 minutes.",
