@@ -190,7 +190,8 @@
         "10": {
             "icon": "spr_camo_bloon",
             "text": [
-                "Camo Bloons sneak by and are not targetable while other bloons are in range."
+                "Camo Bloons sneak by and are not targetable while other bloons are in range.",
+                "Some towers are capable of targetting both camos and non-camos at the same time."
             ]
         },
         "45": {

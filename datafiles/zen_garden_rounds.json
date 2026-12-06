@@ -59,11 +59,17 @@
 			"round_icon_index": 1
 		},
 		{
-			"class": "normal", "layer": "blue", "count": 20, "spread": 60, "cooldown": 0,
+			"class": "normal", "layer": "blue", "count": 15, "spread": 80, "cooldown": 0
+		},
+		{
+			"class": "splitter", "layer": "red", "count": 15, "spread": 80, "cooldown": 30
+		},
+		{
+			"class": "normal", "layer": "blue", "count": 15, "spread": 80, "cooldown": 5,
 			"properties": ["camo"]
 		},
 		{
-			"class": "splitter", "layer": "red", "count": 20, "spread": 60, "cooldown": 30,
+			"class": "splitter", "layer": "red", "count": 15, "spread": 80, "cooldown": 35,
 			"properties": ["camo"]
 		}
 	],
@@ -127,10 +133,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ninja", "layer": "red", "count": 16, "spread": 70, "cooldown": 0
+			"class": "ninja", "layer": "red", "count": 20, "spread": 60, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "blue", "count": 20, "spread": 20, "cooldown": 20
+			"class": "splitter", "layer": "blue", "count": 30, "spread": 20, "cooldown": 200
 		}
 	],
 	[
@@ -139,10 +145,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "pink", "count": 100, "spread": 20, "cooldown": 0
+			"class": "normal", "layer": "pink", "count": 60, "spread": 30, "cooldown": 0
 		},
 		{
-			"class": "bloom", "layer": "bloom", "count": 8, "spread": 150, "cooldown": 0
+			"class": "bloom", "layer": "bloom", "count": 10, "spread": 150, "cooldown": 0
 		}
 	],
 	[
@@ -164,6 +170,9 @@
 		},
 		{
 			"class": "ninja", "layer": "blue", "count": 16, "spread": 100, "cooldown": 0
+		},
+		{
+			"class": "splitter", "layer": "blue", "count": 25, "spread": 50, "cooldown": 100
 		}
 	],
 	[
@@ -172,10 +181,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "splitter", "layer": "yellow", "count": 40, "spread": 24, "cooldown": 0
+			"class": "splitter", "layer": "yellow", "count": 30, "spread": 30, "cooldown": 0
 		},
 		{
-			"class": "bloom", "layer": "spring", "count": 6, "spread": 180, "cooldown": 0
+			"class": "bloom", "layer": "spring", "count": 8, "spread": 180, "cooldown": 0
 		}
 	],
 	[
@@ -196,10 +205,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "pink", "count": 100, "spread": 8, "cooldown": 0
+			"class": "normal", "layer": "pink", "count": 60, "spread": 12, "cooldown": 300
 		},
 		{
-			"class": "ceramic", "layer": "ceramic", "count": 2, "spread": 300, "cooldown": 1000
+			"class": "ceramic", "layer": "ceramic", "count": 3, "spread": 350, "cooldown": 0
 		}
 	],
 	[
@@ -233,7 +242,7 @@
 			"class": "ninja", "layer": "green", "count": 12, "spread": 105, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 30, "spread": 40, "cooldown": 20
+			"class": "splitter", "layer": "pink", "count": 20, "spread": 20, "cooldown": 200
 		}
 	],
 	[
@@ -242,7 +251,7 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ninja", "layer": "green", "count": 12, "spread": 105, "cooldown": 0
+			"class": "ninja", "layer": "green", "count": 16, "spread": 105, "cooldown": 0
 		},
 		{
 			"class": "firey", "layer": "paper_lantern", "count": 4, "spread": 240, "cooldown": 0
@@ -254,7 +263,10 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 60, "spread": 10, "cooldown": 0
+			"class": "splitter", "layer": "pink", "count": 40, "spread": 10, "cooldown": 400
+		},
+		{
+			"class": "ninja", "layer": "green", "count": 16, "spread": 105, "cooldown": 0
 		}
 	],
 	[
@@ -263,11 +275,11 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "splitter", "layer": "yellow", "count": 130, "spread": 10, "cooldown": 0,
+			"class": "splitter", "layer": "yellow", "count": 80, "spread": 10, "cooldown": 300,
 			"properties": ["camo"]
 		},
 		{
-			"class": "pot", "layer": "ceramic", "count": 8, "spread": 200, "cooldown": 300
+			"class": "pot", "layer": "ceramic", "count": 8, "spread": 200, "cooldown": 0
 		}
 	],
 	[
@@ -279,7 +291,7 @@
 			"class": "ninja", "layer": "red", "count": 50, "spread": 25, "cooldown": 0
 		},
 		{
-			"class": "ninja", "layer": "yellow", "count": 8, "spread": 75, "cooldown": 400
+			"class": "ninja", "layer": "yellow", "count": 12, "spread": 60, "cooldown": 300
 		}
 	],
 	[
@@ -297,13 +309,13 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ninja", "layer": "pink", "count": 6, "spread": 45, "cooldown": 0
+			"class": "ninja", "layer": "pink", "count": 8, "spread": 45, "cooldown": 0
 		},
 		{
 			"class": "firey", "layer": "paper_lantern", "count": 12, "spread": 120, "cooldown": 0
 		},
 		{
-			"class": "ninja", "layer": "pink", "count": 6, "spread": 45, "cooldown": 990
+			"class": "ninja", "layer": "pink", "count": 8, "spread": 45, "cooldown": 990
 		}
 	],
 	[
@@ -312,8 +324,11 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 120, "spread": 2, "cooldown": 0,
+			"class": "splitter", "layer": "pink", "count": 90, "spread": 2, "cooldown": 600,
 			"properties": ["tattered"]
+		},
+		{
+			"class": "ninja", "layer": "pink", "count": 8, "spread": 45, "cooldown": 0
 		}
 	],
 	[
@@ -334,11 +349,11 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 140, "spread": 10, "cooldown": 0,
+			"class": "splitter", "layer": "pink", "count": 120, "spread": 5, "cooldown": 450,
 			"properties": ["camo"]
 		},
 		{
-			"class": "pot", "layer": "brick", "count": 4, "spread": 300, "cooldown": 300
+			"class": "pot", "layer": "brick", "count": 4, "spread": 300, "cooldown": 0
 		}
 	],
 	[
@@ -347,7 +362,7 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "ninja", "layer": "pink", "count": 24, "spread": 60, "cooldown": 0
+			"class": "ninja", "layer": "pink", "count": 30, "spread": 50, "cooldown": 0
 		}
 	],
 	[
@@ -374,7 +389,7 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "ninja", "layer": "pink", "count": 36, "spread": 45, "cooldown": 0
+			"class": "ninja", "layer": "pink", "count": 40, "spread": 40, "cooldown": 0
 		}
 	],
 	[
@@ -383,7 +398,8 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "normal", "layer": "zebra", "count": 150, "spread": 5, "cooldown": 0
+			"class": "normal", "layer": "zebra", "count": 100, "spread": 10, "cooldown": 0,
+			"properties": ["camo"]
 		},
 		{
 			"class": "pot", "layer": "ceramic", "count": 16, "spread": 70, "cooldown": 0
@@ -395,7 +411,7 @@
 			"round_icon_index": 5
 		},
 		{
-			"class": "ninja", "layer": "rainbow", "count": 12, "spread": 120, "cooldown": 0
+			"class": "ninja", "layer": "rainbow", "count": 15, "spread": 105, "cooldown": 0
 		}
 	],
 	[
@@ -434,7 +450,7 @@
 			"round_icon_index": 5
 		},
 		{
-			"class": "ninja", "layer": "rainbow", "count": 24, "spread": 60, "cooldown": 0
+			"class": "ninja", "layer": "rainbow", "count": 30, "spread": 55, "cooldown": 0
 		}
 	],
 	[
@@ -452,7 +468,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "pot", "layer": "gardening", "count": 3, "spread": 400, "cooldown": 0
+			"class": "pot", "layer": "gardening", "count": 3, "spread": 450, "cooldown": 0
+		},
+		{
+			"class": "ninja", "layer": "rainbow", "count": 20, "spread": 30, "cooldown": 300
 		}
 	]
 ]

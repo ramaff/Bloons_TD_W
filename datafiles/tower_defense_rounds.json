@@ -240,7 +240,7 @@
 			"class": "stuffed", "layer": "pink", "count": 20, "spread": 40, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "blue", "count": 15, "spread": 30, "cooldown": 800,
+			"class": "splitter", "layer": "blue", "count": 15, "spread": 30, "cooldown": 300,
 			"properties": ["camo"]
 		}
 	],
@@ -328,7 +328,7 @@
 			"class": "lead", "layer": "block", "count": 5, "spread": 200, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 20, "spread": 30, "cooldown": 300,
+			"class": "splitter", "layer": "pink", "count": 30, "spread": 20, "cooldown": 300,
 			"properties": ["camo"]
 		}
 	],
@@ -401,7 +401,7 @@
 			"class": "lead", "layer": "block", "count": 15, "spread": 60, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 20, "spread": 30, "cooldown": 300,
+			"class": "splitter", "layer": "pink", "count": 40, "spread": 20, "cooldown": 100,
 			"properties": ["camo"]
 		}
 	],

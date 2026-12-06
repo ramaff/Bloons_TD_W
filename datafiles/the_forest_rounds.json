@@ -146,14 +146,11 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "normal",
-			"layer": "green",
-			"count": 20,
-			"spread": 30,
-			"cooldown": 0,
-			"properties": [
-				"camo"
-			]
+			"class": "normal", "layer": "green", "count": 30, "spread": 24, "cooldown": 0,
+			"properties": ["camo"]
+		},
+		{
+			"class": "normal", "layer": "green", "count": 30, "spread": 24, "cooldown": 12
 		}
 	],
 	[
@@ -255,14 +252,11 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "normal",
-			"layer": "green",
-			"count": 60,
-			"spread": 15,
-			"cooldown": 0,
-			"properties": [
-				"camo"
-			]
+			"class": "normal", "layer": "green", "count": 75, "spread": 12, "cooldown": 0,
+			"properties": ["camo"]
+		},
+		{
+			"class": "normal", "layer": "green", "count": 75, "spread": 12, "cooldown": 6
 		}
 	],
 	[

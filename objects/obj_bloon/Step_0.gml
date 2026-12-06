@@ -62,6 +62,10 @@ if variable_struct_exists(bloon_stats, "goop") {
 	
 	speed = bloon_stats.speed * _move_percent;
 	path_speed = bloon_stats.speed * _move_percent;
+	if instance_exists(target) {
+		target.path_speed = bloon_stats.speed * _move_percent;	
+		target.speed = bloon_stats.speed * _move_percent;
+	}
 }
 
 if variable_struct_exists(bloon_stats, "snow") {
@@ -78,6 +82,10 @@ if variable_struct_exists(bloon_stats, "snow") {
 	
 	speed = bloon_stats.speed * _move_percent;
 	path_speed = bloon_stats.speed * _move_percent;
+	if instance_exists(target) {
+		target.path_speed = bloon_stats.speed * _move_percent;	
+		target.speed = bloon_stats.speed * _move_percent;
+	}
 }
 
 if variable_struct_exists(bloon_stats, "freeze") {
@@ -92,9 +100,17 @@ if variable_struct_exists(bloon_stats, "freeze") {
 		if image_blend = FREEZE_COLOR {
 			image_blend = c_white	
 		}
+		if instance_exists(target) {
+			target.path_speed = bloon_stats.speed;	
+			target.speed = bloon_stats.speed;
+		}
 	} else {
 		speed = 0;
 		path_speed = 0;
+		if instance_exists(target) {
+			target.path_speed = 0;	
+			target.speed = 0;
+		}
 	}
 }
 

@@ -80,6 +80,7 @@ function scr_apply_damage_to_bloon(_bloon_stats, _damage, _round, _bloon = noone
 			}
 			_child_stats.properties = array_concat(_child_stats.properties, _bloon_stats.properties)
 			_child_stats.remaining_value = _bloon_stats.remaining_value / array_length(_children)
+			_child_stats.rbe = _child_stats.rbe
 			
 			var _promotable = {
 				"normal": true,
@@ -358,6 +359,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 		var _child_class = variable_struct_get(_resulting_bloons[_i], "class")
 		var _child_properties = variable_struct_get(_resulting_bloons[_i], "properties")
 		var _child_remaining_value = variable_struct_get(_resulting_bloons[_i], "remaining_value")
+		var _child_rbe = variable_struct_get(_resulting_bloons[_i], "rbe")
 		
 		var _bloon_object = scr_bloon_class_to_object(_child_class);
 		
@@ -372,6 +374,11 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 		
 		if variable_struct_exists(_bloon.bloon_stats, "snow") {
 			if _bloon.bloon_stats.snow > 1 and _bloon.bloon_stats.layers <= _bloon.bloon_stats.snow {
+				// add pop count
+				if instance_exists(_tower) {
+					_tower.pop_count += _child_rbe
+				}
+				
 				global.money += global.cash_flow * max(0, (_bloon.bloon_stats.remaining_value - 1))
 				//if _bloon.bloon_stats.snow > 3 and !irandom(5) {
 				if _bloon.bloon_stats.snow > 3 and (_projectile_stats.pierce mod 10 == 9) {

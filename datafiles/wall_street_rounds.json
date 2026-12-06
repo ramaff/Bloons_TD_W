@@ -61,6 +61,9 @@
 		{
 			"class": "normal", "layer": "green", "count": 30, "spread": 60, "cooldown": 0,
 			"properties": ["camo"]
+		},
+		{
+			"class": "normal", "layer": "green", "count": 30, "spread": 60, "cooldown": 15
 		}
 	],
 	[
@@ -120,15 +123,17 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 0,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 5,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 5
 		},
 		{
 			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 10,
+			"properties": ["camo"]
+		},
+		{
+			"class": "splitter", "layer": "green", "count": 5, "spread": 125, "cooldown": 15,
 			"properties": ["camo"]
 		}
 	],
@@ -356,15 +361,17 @@
 			"round_icon_index": 4
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 0,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 5,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 5
 		},
 		{
 			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 10,
+			"properties": ["camo"]
+		},
+		{
+			"class": "splitter", "layer": "pink", "count": 30, "spread": 60, "cooldown": 15,
 			"properties": ["camo"]
 		}
 	],
@@ -423,15 +430,17 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 0,
-			"properties": ["camo"]
+			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 0
 		},
 		{
-			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 5,
-			"properties": ["camo"]
+			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 5
 		},
 		{
 			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 10,
+			"properties": ["camo"]
+		},
+		{
+			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 120, "cooldown": 15,
 			"properties": ["camo"]
 		}
 	],
@@ -497,15 +506,17 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 0,
-			"properties": ["camo"]
+			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 0
 		},
 		{
-			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 5,
-			"properties": ["camo"]
+			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 5
 		},
 		{
 			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 10,
+			"properties": ["camo"]
+		},
+		{
+			"class": "ceramic", "layer": "brick", "count": 15, "spread": 90, "cooldown": 15,
 			"properties": ["camo"]
 		}
 	],

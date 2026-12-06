@@ -947,7 +947,7 @@ function scr_setup_tower_stats(){
 			projectile_stats: [],
 			abilities: {
 				"Supply Drop": {
-					"charge_time": 120,
+					"charge_time": 180,
 					"charge": 0,
 					"max_charges": 1,
 					"charges": 1,
@@ -972,7 +972,7 @@ function scr_setup_tower_stats(){
 			projectile_stats: [],
 			abilities: {
 				"Summon Golden Bloon": {
-					"charge_time": 180,
+					"charge_time": 270,
 					"charge": 0,
 					"max_charges": 1,
 					"charges": 1,
@@ -984,7 +984,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_bongo_monkey",
 			tower_object: "obj_bongo_monkey",
 			butt_sprite: "spr_bongo_tower_butt",
-			flavor_text: "1 in 4 bloons popped in range give extra cash when popped.",
+			flavor_text: "1 in 4 bloons popped in range give double cash when popped.",
 			total_cost: 750,
 			upgrade_cost: 0,
 			range: 100,

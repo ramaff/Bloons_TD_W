@@ -2499,11 +2499,11 @@ function scr_setup_bloon_stats(){
 			],
 			"red": {
 				sprite: "spr_samurai_tack",
-				layers: 4100,
-				rbe: 4100,
+				layers: 4900,
+				rbe: 4900,
 				"big_bloon_tier": 5,
 				damage: 70,
-				health: 4100,
+				health: 4900,
 				density: 1,
 				speed: 1.3,
 			}

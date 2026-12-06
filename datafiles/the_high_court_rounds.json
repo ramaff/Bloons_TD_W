@@ -200,15 +200,17 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 0,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 0
 		},
 		{
-			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 5,
-			"properties": ["camo"]
+			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 5
 		},
 		{
 			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 10,
+			"properties": ["camo"]
+		},
+		{
+			"class": "splitter", "layer": "green", "count": 10, "spread": 125, "cooldown": 15,
 			"properties": ["camo"]
 		}
 	],
@@ -362,23 +364,24 @@
 			"round_icon_index": 2
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 0,
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 0
+		},
+		{
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 5
+		},
+		{
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 10
+		},
+		{
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 15,
 			"properties": ["camo"]
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 5,
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 20,
 			"properties": ["camo"]
 		},
 		{
-			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 10,
-			"properties": ["camo"]
-		},
-		{
-			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 10,
-			"properties": ["camo"]
-		},
-		{
-			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 10,
+			"class": "splitter", "layer": "pink", "count": 10, "spread": 125, "cooldown": 25,
 			"properties": ["camo"]
 		}
 	],
@@ -536,7 +539,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ceramic", "layer": "ceramic", "count": 25, "spread": 10, "cooldown": 0,
+			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 10, "cooldown": 0
+		},
+		{
+			"class": "ceramic", "layer": "ceramic", "count": 15, "spread": 10, "cooldown": 5,
 			"properties": ["camo"]
 		}
 	],
@@ -681,7 +687,10 @@
 			"round_icon_index": 0
 		},
 		{
-			"class": "ceramic", "layer": "brick", "count": 20, "spread": 10, "cooldown": 0,
+			"class": "ceramic", "layer": "brick", "count": 12, "spread": 10, "cooldown": 0
+		},
+		{
+			"class": "ceramic", "layer": "brick", "count": 12, "spread": 10, "cooldown": 5,
 			"properties": ["camo"]
 		}
 	],
