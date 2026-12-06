@@ -19,7 +19,7 @@
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"887b3f20-b2c0-463c-92f3-ea791428b40f","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"887b3f20-b2c0-463c-92f3-ea791428b40f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ef8badaf-939c-4074-a294-34c07543ce1d","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"ef8badaf-939c-4074-a294-34c07543ce1d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","blendMode":0,"displayName":"default","isLocked":false,"name":"c1b51564-6803-481e-99e9-a34ff7fec5fc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_green_monkey_butt",
