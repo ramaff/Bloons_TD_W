@@ -4,7 +4,7 @@ event_inherited();
 //show_debug_message(thorns)
 
 if attacked {
-	thorns -= 2.5
+	thorns -= 3
 } else if stun > 0 {
 	thorns -= 0.05
 }

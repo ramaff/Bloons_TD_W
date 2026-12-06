@@ -1,7 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
 var _potency = bloon_stats.layers
-var _target = scr_bloon_projectile_target(160 + (_potency * 2.5), x, y)
+var _target = scr_bloon_projectile_target(175 + (_potency * 1), x, y)
 
 if instance_exists(_target) {
 	var _count = floor(_potency / 5)

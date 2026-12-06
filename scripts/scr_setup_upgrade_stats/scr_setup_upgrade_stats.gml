@@ -177,9 +177,9 @@ function scr_setup_upgrade_stats(){
 				upgrade_string: "Stones skip and pop 3 more bloons."
 			},
 			"sharp sight": {
-				camo_detection: true,
+				damage_keys: {"camo": true, "normal": true},
 				range: 40,
-				upgrade_string: "Allows the sling monkey to pop camo bloons, and target further."
+				upgrade_string: "Allows the sling monkey to pop camo and non-camo at the same time. Also target further."
 			},
 			"Long Shot": {
 				fire_rate_multiplier: 1.333,
@@ -451,10 +451,10 @@ function scr_setup_upgrade_stats(){
 				fire_rate_multiplier: 1.5
 			},
 			"Hand Eye Coordination": {
-				upgrade_string: "Increases yoyo range and detects camo.",
+				upgrade_string: "Increases yoyo range and detects camo/non camo at the same time.",
 				range: 40,
 				upgrade_script: scr_trickster_projectile_replace,
-				camo_detection: true
+				damage_keys: {"camo": true, "normal": true},
 			},
 			"Finishing Performance": {
 				upgrade_string: "Spawn two extra sets of yoyos. Can be charged up twice.",
@@ -629,8 +629,7 @@ function scr_setup_upgrade_stats(){
 						speed: 8,
 						lifespan: 240,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -640,8 +639,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: -30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -651,8 +649,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: 30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					}
 				],
 				upgrade_string: "Marbles pop more bloons, and last longer"
@@ -668,8 +665,7 @@ function scr_setup_upgrade_stats(){
 						speed: 8,
 						lifespan: 240,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -679,8 +675,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: -20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -690,8 +685,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: 20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -701,8 +695,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: -30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_bigger_marble",
@@ -712,8 +705,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 240,
 						direction: 30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					}
 				],
 				upgrade_string: "Throws out 5 marbles at once."
@@ -732,8 +724,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 420,
 						tick_frequency: 60,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_top",
@@ -745,8 +736,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 60,
 						direction: -20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_top",
@@ -758,8 +748,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 60,
 						direction: 20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_top",
@@ -771,8 +760,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 60,
 						direction: -30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_top",
@@ -784,8 +772,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 60,
 						direction: 30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					}
 				],
 				upgrade_string: "Throws spinning tops instead of marbles that pop much more bloons and can hit multiple times each."
@@ -803,8 +790,7 @@ function scr_setup_upgrade_stats(){
 						lifespan: 480,
 						tick_frequency: 15,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_blade_top",
@@ -816,8 +802,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 15,
 						direction: -20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_blade_top",
@@ -829,8 +814,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 15,
 						direction: 20,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_blade_top",
@@ -842,8 +826,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 15,
 						direction: -30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					},
 					{
 						sprite: "spr_spinning_blade_top",
@@ -855,8 +838,7 @@ function scr_setup_upgrade_stats(){
 						tick_frequency: 15,
 						direction: 30,
 						friction: 0.2,
-						image_angle: 0,
-						camo_detection: true
+						image_angle: 0
 					}
 				],
 				upgrade_string: "Spinning tops have blades now which rapidly shred bloons."
@@ -1102,10 +1084,10 @@ function scr_setup_upgrade_stats(){
 				upgrade_string: "Assassin is equiped with two blades now."
 			},
 			"Shadowy Sight": {
-				camo_detection: true,
+				damage_keys: {"camo": true, "normal": true},
 				range: 80,
 				fire_rate_multiplier: 1.25,
-				upgrade_string: "The assassin can see further and detect camo and attack slightly more often."
+				upgrade_string: "The assassin can see further and detect camo/non camo concurrently. Also attacks slightly more often."
 			},
 			"Multi-Strikes": {
 				attack_barrages: 2,
@@ -1167,7 +1149,6 @@ function scr_setup_upgrade_stats(){
 			},
 			"Goo Cube": {
 				range: 20,
-				camo_detection: true,
 				projectile_replacement: true,
 				projectile_stats: [
 					{
@@ -1178,14 +1159,12 @@ function scr_setup_upgrade_stats(){
 						lifespan: 20,
 						goop: 1,
 						goop_time: 180,
-						camo_detection: true,
 						lead_hit: true,
 						expire_burst_activation: true,
 						projectile_burst: [
 							{
 								projectile_count: 4,
 								projectile_spread: 90,
-								camo_detection: true,
 								sprite: "spr_goop",
 								pierce: 8,
 								damage: 1,
@@ -1209,13 +1188,13 @@ function scr_setup_upgrade_stats(){
 								damage: 0,
 								speed: 20,
 								lifespan: 20,
-								camo_detection: true,
+								damage_keys: BASE_ALL_DAMAGE_KEYS,
 								lead_hit: true,
 								expire_burst_activation: true,
 								projectile_burst: [
 									{
 										sprite: "spr_goo_cube",
-										camo_detection: true,
+										damage_keys: BASE_ALL_DAMAGE_KEYS,
 										pierce: 60,
 										damage: 1,
 										speed: 3,
@@ -1230,13 +1209,13 @@ function scr_setup_upgrade_stats(){
 						]
 					}
 				],
-				upgrade_string: "Puts bloons into goo cubes that block bloons from progressing further into the track. Goo cubes block camo as well."
+				upgrade_string: "Puts bloons into goo cubes that block bloons from progressing further into the track. Goo cubes block any bloon regardless of camo as well."
 			},
 			"Goo Pool": {
 				fire_rate_multiplier: 1.666,
-				camo_detection: true,
+				damage_keys: BASE_ALL_DAMAGE_KEYS,
 				range: 20,
-				upgrade_string: "Covers the nearby track with a goo pool that causes projectiles to stick to the ground for a long time. Pools pop camo and lead.",
+				upgrade_string: "Covers the nearby track with a goo pool that causes projectiles to stick to the ground for a long time. Pools pop camo regardless of targetting, and pop lead.",
 				additional_attacks: [
 					{
 						delay: 240,
@@ -1258,7 +1237,7 @@ function scr_setup_upgrade_stats(){
 								goop_time: 180,
 								image_angle: 0,
 								relative_depth: 30,
-								camo_detection: true,
+								damage_keys: BASE_ALL_DAMAGE_KEYS,
 								lead_hit: true
 							},
 							{
@@ -1276,7 +1255,7 @@ function scr_setup_upgrade_stats(){
 								goop_time: 180,
 								image_angle: 0,
 								relative_depth: 30,
-								camo_detection: true,
+								damage_keys: BASE_ALL_DAMAGE_KEYS,
 								lead_hit: true
 							}
 						]
@@ -1381,7 +1360,6 @@ function scr_setup_upgrade_stats(){
 							{
 								sprite: "spr_banana_peel",
 								lead_hit: true,
-								camo_detection: true,
 								lifespan: 240,
 								speed: 0,
 								direction: 0,
@@ -1407,7 +1385,6 @@ function scr_setup_upgrade_stats(){
 						object: "obj_stick_to_tower_proj",
 						sprite: "spr_scooter_monkey",
 						pierce: 1000000,
-						camo_detection: true,
 						damage: 2,
 						speed: 0,
 						lifespan: 9999
@@ -1426,7 +1403,6 @@ function scr_setup_upgrade_stats(){
 							{
 								sprite: "spr_banana_peel",
 								lead_hit: true,
-								camo_detection: true,
 								lifespan: 240,
 								speed: 0,
 								direction: 0,
@@ -1444,7 +1420,6 @@ function scr_setup_upgrade_stats(){
 							{
 								sprite: "spr_bloon_on_fire",
 								lead_hit: true,
-								camo_detection: true,
 								lifespan: 36,
 								speed: 0,
 								direction: 0,
@@ -1462,7 +1437,6 @@ function scr_setup_upgrade_stats(){
 						object: "obj_stick_to_tower_proj",
 						sprite: "spr_skateboard_monkey",
 						lead_hit: true,
-						camo_detection: true,
 						pierce: 1000000,
 						damage: 3,
 						speed: 0,
@@ -1472,101 +1446,7 @@ function scr_setup_upgrade_stats(){
 			}
 		},
 		"bongo_monkey": {
-			"Louder Music": {
-				range: 30,
-				upgrade_string: "Increases the range of the bongo."
-			},
-			"Inspiring Music": {
-				upgrade_string: "Towers within the bongo's range have their attack speed increased by 15%."
-			},
-			"Spray Paint Artist": {
-				upgrade_string: "Paints over camo and tattered bloons, turning them into normal bloons instead. Paint fades after 4 seconds.",
-				projectile_replacement: true,
-				tower_attack_script: scr_spray_paint_spray,
-				tower_sprite: "spr_spray_paint_monkey",
-				camo_detection: true,
-				projectile_stats: [
-					{
-						sprite: "spr_spray_paint_red",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120
-					},
-					{
-						sprite: "spr_spray_paint_blue",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						direction: 120,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120
-					},
-					{
-						sprite: "spr_spray_paint_green",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						direction: 240,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120
-					}
-				]
-			},
-			"Complete Makeover": {
-				upgrade_string: "Converts bloons within range into a different color. The color is determined by the targetting of the tower.",
-				projectile_replacement: true,
-				projectile_stats: [
-					{
-						sprite: "spr_spray_paint_red",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120,
-						make_over: true
-					},
-					{
-						sprite: "spr_spray_paint_blue",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						direction: 120,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120,
-						make_over: true
-					},
-					{
-						sprite: "spr_spray_paint_green",
-						pierce: 12,
-						damage: 0,
-						speed: 13,
-						direction: 240,
-						lifespan: 10,
-						camo_detection: true,
-						lead_hit: true,
-						paint: 1,
-						paint_time: 120,
-						make_over: true
-					}
-				]
-			}
+
 		},
 		"spray_paint_monkey": {
 			

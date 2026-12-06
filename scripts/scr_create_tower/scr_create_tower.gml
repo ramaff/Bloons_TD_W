@@ -33,7 +33,6 @@ function scr_create_tower(_tower_id, _tower_stats){
 			"fire_rate_multiplier": 1,
 			"range": 0,
 			"lifespan": 0,
-			"camo_detection": false,
 			"lead_hit": false
 		}
 		

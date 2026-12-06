@@ -436,13 +436,13 @@ function scr_setup_tower_stats(){
 		"marbles_monkey": {
 			tower_sprite: "spr_marbles_monkey",
 			butt_sprite: "spr_marbles_monkey_tower_butt",
-			flavor_text: "Throws marbles on to the ground that spend a long time and pop passing by bloons.",
+			flavor_text: "Throws marbles on to the ground that spend a long time and pop passing by bloons. Marbles hit camos/non-camos at the same time.",
 			total_cost: 450,
 			upgrade_cost: 0,
 			range: 155,
 			delay: 59,
 			attack_cooldown: 0,
-			camo_detection: true,
+			damage_keys: BASE_ALL_DAMAGE_KEYS,
 	
 			projectile_stats: [
 				{
@@ -452,8 +452,7 @@ function scr_setup_tower_stats(){
 					speed: 8,
 					lifespan: 120,
 					friction: 0.2,
-					image_angle: 0,
-					camo_detection: true
+					image_angle: 0
 				},
 				{
 					sprite: "spr_marble",
@@ -463,8 +462,7 @@ function scr_setup_tower_stats(){
 					direction: -30,
 					lifespan: 120,
 					friction: 0.2,
-					image_angle: 0,
-					camo_detection: true
+					image_angle: 0
 				},
 				{
 					sprite: "spr_marble",
@@ -474,8 +472,7 @@ function scr_setup_tower_stats(){
 					direction: 30,
 					lifespan: 120,
 					friction: 0.2,
-					image_angle: 0,
-					camo_detection: true
+					image_angle: 0
 				}
 			],
 			upgrades: [
@@ -849,7 +846,7 @@ function scr_setup_tower_stats(){
 			tower_sprite: "spr_skateboard_monkey",
 			tower_object: "obj_skateboard_monkey",
 			butt_sprite: "spr_skateboard_monkey_butt",
-			flavor_text: "Rides along the track, popping everything it runs into.",
+			flavor_text: "Rides along the track, popping everything it runs into. Runs into camos as well.",
 			damage_keys: BASE_ALL_DAMAGE_KEYS,
 			tower_base: true,
 			tower_base_sprite: "spr_grind_rail",
@@ -857,15 +854,13 @@ function scr_setup_tower_stats(){
 			upgrade_cost: 0,
 			range: 160,
 			delay: 60,
-			attack_cooldown: 0,
-			camo_detection: true,
+			attack_cooldown: 0
 	
 			projectile_stats: [
 				{
 					object: "obj_stick_to_tower_proj",
 					sprite: "spr_skateboard_monkey",
 					pierce: 1000000,
-					camo_detection: true,
 					damage: 1,
 					speed: 0,
 					lifespan: 9999
@@ -1013,7 +1008,6 @@ function scr_setup_tower_stats(){
 	
 			tower_attack_script: scr_spray_paint_spray,
 			tower_sprite: "spr_spray_paint_monkey",
-			camo_detection: true,
 			projectile_stats: [
 				{
 					sprite: "spr_spray_paint",
@@ -1023,7 +1017,6 @@ function scr_setup_tower_stats(){
 					damage: 0,
 					speed: 13,
 					lifespan: 10,
-					camo_detection: true,
 					lead_hit: true,
 					paint: 1,
 					paint_time: 120,

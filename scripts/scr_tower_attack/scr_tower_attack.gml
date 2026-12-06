@@ -17,6 +17,9 @@ function scr_tower_attack(_tower_stats = tower_stats, _projectile_stats = tower_
 	if variable_struct_exists(_tower_stats, "damage_keys") {
 		_damage_keys = variable_clone(_tower_stats.damage_keys)
 	}
+	// For future: If the targetted bloons is a plain_sight, 
+	// then the tower should only target that plainsight bloon,
+	// unless the tower's original damage keys target plainsight
 	variable_struct_set(_damage_keys, target.bloon_stats.target_category, true)
 	
 	if variable_struct_exists(_tower_stats, "no_target") {
