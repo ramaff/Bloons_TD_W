@@ -854,7 +854,7 @@ function scr_setup_tower_stats(){
 			upgrade_cost: 0,
 			range: 160,
 			delay: 60,
-			attack_cooldown: 0
+			attack_cooldown: 0,
 	
 			projectile_stats: [
 				{
@@ -929,7 +929,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_goodie",
 			tower_sprite: "spr_supply_drop_pad",
 			butt_sprite: "spr_supply_drop_butt",
-			flavor_text: "Gives $200 every 2 minutes.",
+			flavor_text: "Gives $200 every 3 minutes.",
 			stun_resist_add: 500,
 			total_cost: 0,
 			upgrade_cost: 0,
@@ -954,7 +954,7 @@ function scr_setup_tower_stats(){
 			tower_object: "obj_golden_bloon_jar",
 			tower_sprite: "spr_golden_bloon_jar",
 			butt_sprite: "spr_golden_bloon_jar_butt",
-			flavor_text: "Unleash a golden bloon every 3 minutes, which gives cash whenever it is damaged.",
+			flavor_text: "Unleash a golden bloon every 4 1/2 minutes, which gives cash whenever it is damaged.",
 			total_cost: 0,
 			upgrade_cost: 0,
 			stun_resist_add: 500,

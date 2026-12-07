@@ -6,6 +6,8 @@ function scr_lasso_start() {
 
 function scr_lasso_capture(_bloon = other.id) {
 	var _lasso = id;
+	var _ox = _lasso.x;
+	var _oy = _lasso.y;
 
 	if !variable_struct_exists(captured_bloons, _bloon) and scr_check_damage_keys(_bloon.bloon_stats, _lasso.projectile_stats) and !variable_struct_exists(_bloon.bloon_stats, "lasso_d") {
 		var _rbe = _bloon.bloon_stats.rbe
@@ -23,6 +25,9 @@ function scr_lasso_capture(_bloon = other.id) {
 				path_end()
 				variable_struct_set(bloon_stats, "none_path", true)
 				variable_struct_set(bloon_stats, "lasso_d", _lasso)
+				x = _capped_bloon.xx + _ox	
+				y = _capped_bloon.yy + _oy
+				path_position = _capped_bloon.pos
 			}
 		}
 	}
@@ -33,7 +38,7 @@ function scr_lasso_capture(_bloon = other.id) {
 function scr_lasso_step() {
 	var _ox = x;
 	var _oy = y;
-	rbe = 0;
+	var _rbe = 0;
 
 	var _captured_bloon_names = variable_struct_get_names(captured_bloons)
 
@@ -51,12 +56,15 @@ function scr_lasso_step() {
 			y = _bloon_struct.yy + _oy
 			path_position = _bloon_struct.pos
 		}
-		rbe += _bloon_struct.id.bloon_stats.rbe
+		_rbe += _bloon_struct.id.bloon_stats.rbe
 	}
+	cur_rbe = _rbe
 	
 }
 
 function scr_lasso_expire() {
+	var _ox = x;
+	var _oy = y;
 	var _captured_bloon_names = variable_struct_get_names(captured_bloons)
 
 	var _total_bloons = array_length(_captured_bloon_names)
@@ -69,13 +77,15 @@ function scr_lasso_expire() {
 			continue
 		}
 		with _bloon_struct.id {
-			variable_struct_set(bloon_stats, "float_to_track", true)
+			variable_struct_set(bloon_stats, "float to track", true)
 			bloon_stats.path = _bloon_struct.path
 			path_position = _bloon_struct.pos
-			scr_float_to_track_setup(id, bloon_stats.path, _bloon_struct.xx, _bloon_struct.yy)
+			speed = bloon_stats.speed
+			path_speed = bloon_stats.speed
+			scr_float_to_track_setup(id, bloon_stats.path, _bloon_struct.xx + _ox, _bloon_struct.yy + _oy)
 			path_end()
-			x = _bloon_struct.xx
-			y = _bloon_struct.yy
+			x = _bloon_struct.xx + _ox	
+			y = _bloon_struct.yy + _oy
 		}
 	}
 }
