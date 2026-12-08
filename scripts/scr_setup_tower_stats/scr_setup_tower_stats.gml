@@ -863,7 +863,8 @@ function scr_setup_tower_stats(){
 					pierce: 1000000,
 					damage: 1,
 					speed: 0,
-					lifespan: 9999
+					no_metallic_break: true,
+					lifespan: 999999
 				}
 			],
 			upgrades: [
@@ -1013,7 +1014,7 @@ function scr_setup_tower_stats(){
 					sprite: "spr_spray_paint",
 					projectile_count: 3,
 					projectile_spread: 120,
-					pierce: 6,
+					pierce: 3,
 					damage: 0,
 					speed: 13,
 					lifespan: 10,

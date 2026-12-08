@@ -280,7 +280,7 @@ function scr_bloon_hit(_bloon = other, _class = "normal", _projectile_stats = pr
 			_bloon.path_speed = _bloon.speed
 		} */
 		if variable_struct_exists(_projectile_stats, "make_over") and !variable_struct_exists(_bloon.bloon_stats, "make_over") {
-			if _bloon.bloon_stats.big_bloon_tier <= 2 and !irandom(4) {
+			if _bloon.bloon_stats.big_bloon_tier <= 2 and !irandom(5) {
 				var _target_layer = _projectile_stats.targeting
 				var _class_stats = struct_get(global.bloon_stats, _class)
 				if variable_struct_exists(_class_stats, _target_layer) {

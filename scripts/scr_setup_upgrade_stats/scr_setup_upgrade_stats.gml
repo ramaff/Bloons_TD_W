@@ -1387,7 +1387,8 @@ function scr_setup_upgrade_stats(){
 						pierce: 1000000,
 						damage: 2,
 						speed: 0,
-						lifespan: 9999
+						no_metallic_break: true,
+						lifespan: 999999
 					}
 				]
 			},
@@ -1440,7 +1441,7 @@ function scr_setup_upgrade_stats(){
 						pierce: 1000000,
 						damage: 3,
 						speed: 0,
-						lifespan: 9999
+						lifespan: 999999
 					}
 				]
 			}
