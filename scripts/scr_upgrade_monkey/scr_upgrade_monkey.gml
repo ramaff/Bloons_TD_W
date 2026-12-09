@@ -21,8 +21,8 @@ function scr_update_tower_stats(_original_stat, _upgrade_stats) {
 		_original_stat.range += _upgrade_stats.range;
 	}
 	
-	if variable_struct_exists(_upgrade_stats, "camo_detection") {
-		_original_stat.camo_detection = _upgrade_stats.camo_detection;
+	if variable_struct_exists(_upgrade_stats, "damage_keys") {
+		_original_stat.damage_keys = scr_merge_struct(_original_stat.damage_keys, _upgrade_stats.damage_keys);
 	}
 	
 }
@@ -44,6 +44,9 @@ function scr_update_projectile_stats(_original_stat, _upgrade_stats) {
 	}
 	if !variable_struct_exists(_original_stat, "projectile_spread") {
 		_original_stat.projectile_spread = 15;
+	}
+	if !variable_struct_exists(_original_stat, "damage_keys") {
+		_original_stat.damage_keys = {}	
 	}
 	
 	if variable_struct_exists(_upgrade_stats, "projectile_sprite") {
@@ -68,8 +71,8 @@ function scr_update_projectile_stats(_original_stat, _upgrade_stats) {
 	if variable_struct_exists(_upgrade_stats, "lifespan") {
 		_original_stat.lifespan += _upgrade_stats.lifespan;
 	}
-	if variable_struct_exists(_upgrade_stats, "camo_detection") {
-		_original_stat.camo_detection = _upgrade_stats.camo_detection;
+	if variable_struct_exists(_upgrade_stats, "damage_keys") {
+		_original_stat.damage_keys = scr_merge_struct(_original_stat.damage_keys, _upgrade_stats.damage_keys);
 	}
 	
 }
