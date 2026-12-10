@@ -132,19 +132,11 @@ function scr_get_bloon_target(_tower_stats, _xx = x, _yy = y, _targeting = "firs
 		}
 		if instance_exists(_target) {
 			_specific_target_cat = _target_order[_i]
-			break;	
-		}
-	}
-	
-	/*
-	with (obj_bloon) {
-		var _p_dist = distance_to_point(_xx, _yy)
-		if _p_dist <= _total_range {
-			if !variable_struct_exists(bloon_stats.projectile_hits, _projectile_id) and script_execute(_targeting_script, id, _best_target_info, _tower_stats, _p_dist, false) {
-				_target = id;
+			if !variable_struct_exists(_tower_stats.damage_keys, _specific_target_cat) {
+				break;	
 			}
 		}
-	} */
+	}
 	
 	return _target
 
