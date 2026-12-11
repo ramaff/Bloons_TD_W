@@ -12,5 +12,4 @@ with instance_create_depth(x - 100 + random(200), y - 80 + random(200), depth + 
 	bamt = other.gift_loop
 	bround = other.bloon_stats.round
 	bpath = other.bloon_stats.path
-	
 }

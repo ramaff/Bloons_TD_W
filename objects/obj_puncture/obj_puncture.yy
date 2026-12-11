@@ -15,7 +15,10 @@
     "name":"Bloon Objects",
     "path":"folders/Objects/Bloons/Bloon Objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_bloon_object_parent",
+    "path":"objects/obj_bloon_object_parent/obj_bloon_object_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

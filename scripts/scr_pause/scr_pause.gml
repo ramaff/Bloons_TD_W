@@ -1,4 +1,4 @@
-#macro PAUSED_OBJECTS [obj_bloon, obj_tower_parent, obj_tower_item, obj_damage_dealer, obj_in_mission_controllers]
+#macro PAUSED_OBJECTS [obj_bloon, obj_tower_parent, obj_tower_item, obj_damage_dealer, obj_in_mission_controllers, obj_bloon_object_parent]
 
 function scr_pause(){
 	global.pause = true

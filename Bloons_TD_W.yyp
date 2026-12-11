@@ -149,6 +149,7 @@
     {"id":{"name":"obj_bloon_animal_bloon","path":"objects/obj_bloon_animal_bloon/obj_bloon_animal_bloon.yy",},},
     {"id":{"name":"obj_bloon_gift","path":"objects/obj_bloon_gift/obj_bloon_gift.yy",},},
     {"id":{"name":"obj_bloon_menu_butt","path":"objects/obj_bloon_menu_butt/obj_bloon_menu_butt.yy",},},
+    {"id":{"name":"obj_bloon_object_parent","path":"objects/obj_bloon_object_parent/obj_bloon_object_parent.yy",},},
     {"id":{"name":"obj_bloon_slicing_ripper","path":"objects/obj_bloon_slicing_ripper/obj_bloon_slicing_ripper.yy",},},
     {"id":{"name":"obj_bloon_target","path":"objects/obj_bloon_target/obj_bloon_target.yy",},},
     {"id":{"name":"obj_bloon_tear","path":"objects/obj_bloon_tear/obj_bloon_tear.yy",},},

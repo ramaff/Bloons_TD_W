@@ -21,10 +21,6 @@ function scr_update_tower_stats(_original_stat, _upgrade_stats) {
 		_original_stat.range += _upgrade_stats.range;
 	}
 	
-	if variable_struct_exists(_upgrade_stats, "damage_keys") {
-		_original_stat.damage_keys = scr_merge_struct(_original_stat.damage_keys, _upgrade_stats.damage_keys);
-	}
-	
 }
 
 function scr_update_projectile_stats(_original_stat, _upgrade_stats) {
@@ -71,9 +67,6 @@ function scr_update_projectile_stats(_original_stat, _upgrade_stats) {
 	if variable_struct_exists(_upgrade_stats, "lifespan") {
 		_original_stat.lifespan += _upgrade_stats.lifespan;
 	}
-	if variable_struct_exists(_upgrade_stats, "damage_keys") {
-		_original_stat.damage_keys = scr_merge_struct(_original_stat.damage_keys, _upgrade_stats.damage_keys);
-	}
 	
 }
 
@@ -86,6 +79,9 @@ function scr_upgrade_monkey(_monkey, _upgrade_stats, _path) {
 	
 	if !variable_struct_exists(_tower_stats, "active_upgrades") {
 		_tower_stats.active_upgrades = {}
+	}
+	if !variable_struct_exists(_tower_stats, "damage_keys") {
+		_tower_stats.damage_keys = {}
 	}
 	var _up_count = 1;
 	if variable_struct_exists(_tower_stats.active_upgrades, _upgrade_stats.keyword) {
@@ -118,6 +114,9 @@ function scr_upgrade_monkey(_monkey, _upgrade_stats, _path) {
 	if variable_struct_exists(_upgrade_stats, "tower_sprite") {
 		_tower_stats.tower_sprite = _upgrade_stats.tower_sprite
 		_monkey.sprite_index = asset_get_index(_tower_stats.tower_sprite)
+	}
+	if variable_struct_exists(_upgrade_stats, "damage_keys") {
+		_tower_stats.damage_keys = scr_merge_struct(_tower_stats.damage_keys, _upgrade_stats.damage_keys);
 	}
 
 	
