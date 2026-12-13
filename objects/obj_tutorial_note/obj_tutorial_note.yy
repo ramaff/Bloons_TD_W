@@ -13,8 +13,8 @@
   "name":"obj_tutorial_note",
   "overriddenProperties":[],
   "parent":{
-    "name":"World Map",
-    "path":"folders/Objects/World Map.yy",
+    "name":"Mission UI",
+    "path":"folders/Objects/Mission UI.yy",
   },
   "parentObjectId":null,
   "persistent":false,

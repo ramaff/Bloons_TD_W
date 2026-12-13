@@ -9,7 +9,7 @@ if page >= array_length(text) {
 	exit;
 }
 
-draw_text_ext_color(x - 208, y + 48, text[page], 24, 368, c_black, c_black, c_black, c_black, 1)
+draw_text_ext_color(x - 208, y + 48, text[page], 24, 420, c_black, c_black, c_black, c_black, 1)
 draw_text_ext_color(x + 208, y + 144, string(page + 1) + "/" + string(array_length(text)), 24, 480, c_black, c_black, c_black, c_black, 1)
 
 if icon != noone {

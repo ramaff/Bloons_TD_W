@@ -63,8 +63,10 @@ if variable_struct_exists(bloon_stats, "goop") {
 	speed = bloon_stats.speed * _move_percent;
 	path_speed = bloon_stats.speed * _move_percent;
 	if instance_exists(target) {
-		target.path_speed = bloon_stats.speed * _move_percent;	
-		target.speed = bloon_stats.speed * _move_percent;
+		if target.object_index = obj_bloon_target {
+			target.path_speed = bloon_stats.speed * _move_percent;	
+			target.speed = bloon_stats.speed * _move_percent;
+		}
 	}
 }
 
@@ -83,8 +85,10 @@ if variable_struct_exists(bloon_stats, "snow") {
 	speed = bloon_stats.speed * _move_percent;
 	path_speed = bloon_stats.speed * _move_percent;
 	if instance_exists(target) {
-		target.path_speed = bloon_stats.speed * _move_percent;	
-		target.speed = bloon_stats.speed * _move_percent;
+		if target.object_index = obj_bloon_target {
+			target.path_speed = bloon_stats.speed * _move_percent;	
+			target.speed = bloon_stats.speed * _move_percent;
+		}
 	}
 }
 
@@ -101,15 +105,19 @@ if variable_struct_exists(bloon_stats, "freeze") {
 			image_blend = c_white	
 		}
 		if instance_exists(target) {
-			target.path_speed = bloon_stats.speed;	
-			target.speed = bloon_stats.speed;
+			if target.object_index = obj_bloon_target {
+				target.path_speed = bloon_stats.speed;	
+				target.speed = bloon_stats.speed;
+			}
 		}
 	} else {
 		speed = 0;
 		path_speed = 0;
 		if instance_exists(target) {
-			target.path_speed = 0;	
-			target.speed = 0;
+			if target.object_index = obj_bloon_target {
+				target.path_speed = 0;	
+				target.speed = 0;
+			}
 		}
 	}
 }
