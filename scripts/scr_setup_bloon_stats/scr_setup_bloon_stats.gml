@@ -1448,7 +1448,7 @@ function scr_setup_bloon_stats(){
 				damage: 40,
 				health: 1500,
 				density: 1,
-				speed: 1.9,
+				speed: 1.15,
 			},
 			"blue": {
 				sprite: "spr_tack_the_ripper_blue",

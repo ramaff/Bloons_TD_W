@@ -75,9 +75,7 @@ function scr_apply_damage_to_bloon(_bloon_stats, _damage, _round, _bloon = noone
 			_child_stats.layer = _layer
 			_child_stats.class = _child_class
 			_child_stats.properties = []
-			if variable_struct_exists(_children[_i], "properties") {
-				_child_stats.properties = variable_struct_get(_children[_i], "properties")
-			}
+			//var _newly_assigned_properties = variable_clone(_child_stats.properties)
 			_child_stats.properties = array_concat(_child_stats.properties, _bloon_stats.properties)
 			_child_stats.remaining_value = _bloon_stats.remaining_value / array_length(_children)
 			_child_stats.rbe = _child_stats.rbe
@@ -126,6 +124,10 @@ function scr_apply_damage_to_bloon(_bloon_stats, _damage, _round, _bloon = noone
 				if _index != -1 {
 					array_delete(_child_stats.properties, _index, 1)
 				}
+			}
+			
+			if variable_struct_exists(_children[_i], "properties") {
+				_child_stats.properties = array_concat(_child_stats.properties, variable_struct_get(_children[_i], "properties"))
 			}
 			
 			_resulting_bloons = array_concat(_resulting_bloons, 
